@@ -594,6 +594,7 @@ window.dash = (() => {
     </div>
     <div class="ev-tete">
       <div class="card"><span class="kpi-l"><span class="t-fr">Puissance actuelle</span><span class="t-en">Current power</span><span class="t-de">Aktuelle Macht</span></span><span class="kpi-v" data-draw="fiche-val" data-source="membres" data-field="puissance" data-fmt="m">—</span><span class="kpi-d"><span class="t-fr">au dernier relevé</span><span class="t-en">at the latest survey</span><span class="t-de">bei der letzten Erfassung</span></span></div>
+      <div class="card"><span class="kpi-l"><span class="t-fr">Éliminations</span><span class="t-en">Kills</span><span class="t-de">Abschüsse</span></span><span class="kpi-v" data-draw="fiche-val" data-source="membres" data-field="eliminations" data-fmt="m">—</span><span class="kpi-d"><span data-draw="fiche-val" data-source="membres" data-field="eliminations" data-fmt="int">—</span> · <span class="t-fr">depuis le relevé précédent :</span><span class="t-en">since the previous survey:</span><span class="t-de">seit der letzten Erfassung:</span> <span data-draw="fiche-val" data-source="membres" data-field="var_eliminations" data-fmt="elim">—</span></span></div>
       <div class="card"><span class="kpi-l"><span class="t-fr">Progression</span><span class="t-en">Progress</span><span class="t-de">Fortschritt</span></span><span class="kpi-v" data-draw="fiche-val" data-source="stats_membres" data-field="progression" data-fmt="signe">—</span><span class="t-fr kpi-d">depuis le premier relevé (<span data-draw="fiche-val" data-source="stats_membres" data-field="premier_releve" data-fmt="date">—</span>)</span><span class="t-en kpi-d">since the first survey (<span data-draw="fiche-val" data-source="stats_membres" data-field="premier_releve" data-fmt="date">—</span>)</span><span class="t-de kpi-d">seit der ersten Erfassung (<span data-draw="fiche-val" data-source="stats_membres" data-field="premier_releve" data-fmt="date">—</span>)</span></div>
       <div class="card"><span class="kpi-l"><span class="t-fr">Piège Léviathan</span><span class="t-en">Leviathan Trap</span><span class="t-de">Leviathan-Falle</span></span><span class="kpi-v"><span data-draw="fiche-val" data-source="stats_membres" data-field="lev_participations" data-fmt="int">—</span> / <span data-draw="fiche-val" data-source="stats_membres" data-field="lev_total" data-fmt="int">—</span></span><span class="t-fr kpi-d">participations · meilleur rang <span data-draw="fiche-val" data-source="stats_membres" data-field="lev_meilleur" data-fmt="int">—</span></span><span class="t-en kpi-d">participations · best rank <span data-draw="fiche-val" data-source="stats_membres" data-field="lev_meilleur" data-fmt="int">—</span></span><span class="t-de kpi-d">Teilnahmen · bester Platz <span data-draw="fiche-val" data-source="stats_membres" data-field="lev_meilleur" data-fmt="int">—</span></span></div>
       <div class="card"><span class="kpi-l"><span class="t-fr">Dégâts Léviathan</span><span class="t-en">Leviathan damage</span><span class="t-de">Schaden am Leviathan</span></span><span class="kpi-v" data-draw="fiche-val" data-source="stats_membres" data-field="lev_degats" data-fmt="m">—</span><span class="kpi-d"><span class="t-fr">cumulés sur les pièges relevés</span><span class="t-en">total over recorded traps</span><span class="t-de">Summe aus den erfassten Fallen</span></span></div>
@@ -841,11 +842,15 @@ dash.calc('membres', {
     const d = instantanes[instantanes.length - 1], p = instantanes[instantanes.length - 2];
     if (!d) return [];
     const prec = new Map(p ? releves.filter((r) => cle(r) === p.cle).map((r) => [r.membre, Number(r.puissance)]) : []);
+    const elimAvant = new Map();
+    for (const r of releves) if (r.eliminations != null && cle(r) !== d.cle) elimAvant.set(r.membre, Number(r.eliminations));
     return releves.filter((r) => cle(r) === d.cle).map((r) => {
       const h = Number(r.connexion_h);
       return {membre: r.membre, rang: r.rang, puissance: Number(r.puissance),
         variation: prec.has(r.membre) ? Number(r.puissance) - prec.get(r.membre) : null,
         niveau: Number(r.niveau), connexion_h: h,
+        eliminations: r.eliminations == null ? null : Number(r.eliminations),
+        var_eliminations: r.eliminations != null && elimAvant.has(r.membre) ? Number(r.eliminations) - elimAvant.get(r.membre) : null,
         statut: h >= 168 ? 'Absent' : h >= 72 ? 'À surveiller' : 'Actif'};
     });
   }
@@ -1220,7 +1225,7 @@ dash.draw('classement', (el) => {
     const f = r.fiche || {};
     const fiche = rfgEl('div', 'cl-fiche');
     const puce = (l, v) => { if (v == null || v === '') return; const p = rfgEl('span'); p.append(rfg.t(l) + ' '); p.append(rfgEl('b', '', String(v))); fiche.append(p); };
-    puce('Phare', f.niveau_phare); puce('Éliminations', f.eliminations == null ? null : String(f.eliminations).replace(/^([\d.]+)\s*([KMB])$/i, (x, n, u) => n.replace('.', ',') + ' ' + u.toUpperCase())); puce('Badge', f.badge_lv != null ? rfg.t('niv.') + ' ' + f.badge_lv : null); puce('Popularité', f.popularite != null ? rfgNb(f.popularite) : null);
+    puce('Phare', f.niveau_phare); puce('Éliminations', mem.get(r.membre) && mem.get(r.membre).eliminations != null ? m1(mem.get(r.membre).eliminations) : f.eliminations == null ? null : String(f.eliminations).replace(/^([\d.]+)\s*([KMB])$/i, (x, n, u) => n.replace('.', ',') + ' ' + u.toUpperCase())); puce('Badge', f.badge_lv != null ? rfg.t('niv.') + ' ' + f.badge_lv : null); puce('Popularité', f.popularite != null ? rfgNb(f.popularite) : null);
     if (fiche.childNodes.length) c.append(fiche);
     grille.append(c);
   }
@@ -1425,7 +1430,7 @@ dash.draw('fiche-val', (el) => {
   const v = r ? r[el.dataset.field] : null;
   el.classList.remove('up', 'down');
   if (f === 'signe' && v) el.classList.add(v > 0 ? 'up' : 'down');
-  el.textContent = v == null ? '—' : f === 'date' ? rfg.dateFr(v) : f === 'depuis' ? rfg.depuis(v) : f === 'signe' ? rfg.signed(v, 'm') : f ? rfg.fmt(v, f) : String(v);
+  el.textContent = v == null ? '—' : f === 'date' ? rfg.dateFr(v) : f === 'depuis' ? rfg.depuis(v) : f === 'signe' ? rfg.signed(v, 'm') : f === 'elim' ? (v > 0 ? '+' : '') + rfg.fmt(v, 'int') : f ? rfg.fmt(v, f) : String(v);
 });
 
 dash.draw('fiche-courbe', (el) => {
@@ -1769,7 +1774,7 @@ dash.draw('progres', (el) => {
     rfgTuile(T('Puissance', 'Power', 'Macht'), rfg.fmt(moi.puissance, 'm'), '#' + rangAll + ' ' + T('sur', 'of', 'von') + ' ' + tri.length + ' ' + T('dans DiDe', 'in DiDe', 'in DiDe')),
     rfgTuile(T('Progression 7 j', '7-day growth', 'Zuwachs 7 T.'), pr ? rfg.signed(pr.gain, 'm') : '—', pr ? '#' + (pi + 1) + ' ' + T('de l\'alliance', 'in the alliance', 'der Allianz') : ''),
     rfgTuile(T('Rang serveur', 'Server rank', 'Server-Rang'), sp ? '#' + sp.rang : T('hors top 100', 'outside top 100', 'außerhalb Top 100'), T('puissance personnelle', 'personal power', 'persönliche Macht')),
-    rfgTuile(T('Éliminations', 'Kills', 'Abschüsse'), sk ? rfg.fmt(sk.valeur, 'm') : '—', sk ? '#' + sk.rang + ' ' + T('du serveur', 'on the server', 'auf dem Server') : T('hors top 100', 'outside top 100', 'außerhalb Top 100')),
+    rfgTuile(T('Éliminations', 'Kills', 'Abschüsse'), sk ? rfg.fmt(sk.valeur, 'm') : moi.eliminations != null ? rfg.fmt(moi.eliminations, 'm') : '—', sk ? '#' + sk.rang + ' ' + T('du serveur', 'on the server', 'auf dem Server') : T('hors top 100', 'outside top 100', 'außerhalb Top 100')),
     rfgTuile(T('Piège Léviathan', 'Leviathan Trap', 'Leviathan-Falle'), lev ? lev.participations + ' ' + T('sur', 'of', 'von') + ' ' + lev.eligibles : '—', lev && lev.serie ? T('série en cours : ', 'current streak: ', 'aktuelle Serie: ') + lev.serie : T('participations', 'participations', 'Teilnahmen')),
     rfgTuile(T('Meilleurs dégâts', 'Best damage', 'Bester Schaden'), lev && lev.meilleurs_degats ? rfg.fmt(lev.meilleurs_degats, 'm') : '—', T('sur un piège', 'in one trap', 'in einer Falle')));
   el.append(tiles);
