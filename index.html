@@ -639,7 +639,7 @@ window.dash = (() => {
   <section class="card">
     <h2 class="ancre" id="records"><span class="t-fr">Tableau des records</span><span class="t-en">Hall of records</span><span class="t-de">Rekordtafel</span></h2>
     <p class="note"><span class="t-fr">Les meilleurs de l'alliance, recalculés à chaque relevé. Clique sur un pseudo pour ouvrir sa fiche.</span><span class="t-en">The alliance's best, recalculated at every survey. Click a name to open their profile.</span><span class="t-de">Die Besten der Allianz, bei jeder Erfassung neu berechnet. Klicke auf einen Namen für das Profil.</span></p>
-    <div class="ev-vue" data-draw="records" data-source="progression7 lev_assiduite serveur evenements"></div>
+    <div class="ev-vue" data-draw="records" data-source="progression7 lev_assiduite serveur evenements membres"></div>
   </section>
 
   <section class="card">
@@ -1639,6 +1639,7 @@ document.querySelectorAll('.fiche-export').forEach((b) => b.addEventListener('cl
 }));
 
 /* ====== Nouveautés : thème néon, Mes progrès, Léviathan, Officiers, Records, Serveur, Carte, Gazette ====== */
+const rfgSrvDernier = (srv) => { const d = {}; for (const r of srv) if (!d[r.classement] || r.date > d[r.classement]) d[r.classement] = r.date; return srv.filter((r) => r.date === d[r.classement]); };
 const T = (fr, en, de) => { const l = rfg.lang(); return l === 'en' ? en : l === 'de' ? de : fr; };
 const rfgJour = (s, n) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const rfgCourt = (s) => { const d = new Date(s + 'T00:00:00Z'); return d.toLocaleDateString(rfg.lang() === 'en' ? 'en-GB' : rfg.lang() === 'de' ? 'de-DE' : 'fr-FR', {day: 'numeric', month: 'short', timeZone: 'UTC'}); };
@@ -1766,7 +1767,7 @@ dash.draw('progres', (el) => {
   const rangAll = tri.findIndex((m) => m.membre === moi.membre) + 1;
   const prog = gp.status === 'ok' ? gp.data : [], pi = prog.findIndex((p) => p.membre === moi.membre), pr = prog[pi];
   const lev = ga.status === 'ok' ? ga.data.find((a) => a.membre === moi.membre) : null;
-  const srv = gv.status === 'ok' ? gv.data : [];
+  const srv = rfgSrvDernier(gv.status === 'ok' ? gv.data : []);
   const sp = srv.find((r) => r.classement === 'puissance' && r.alliance === 'DiDe' && r.nom === moi.membre);
   const sk = srv.find((r) => r.classement === 'eliminations' && r.alliance === 'DiDe' && r.nom === moi.membre);
   const tiles = rfgEl('div', 'ev-tete');
@@ -1774,7 +1775,8 @@ dash.draw('progres', (el) => {
     rfgTuile(T('Puissance', 'Power', 'Macht'), rfg.fmt(moi.puissance, 'm'), '#' + rangAll + ' ' + T('sur', 'of', 'von') + ' ' + tri.length + ' ' + T('dans DiDe', 'in DiDe', 'in DiDe')),
     rfgTuile(T('Progression 7 j', '7-day growth', 'Zuwachs 7 T.'), pr ? rfg.signed(pr.gain, 'm') : '—', pr ? '#' + (pi + 1) + ' ' + T('de l\'alliance', 'in the alliance', 'der Allianz') : ''),
     rfgTuile(T('Rang serveur', 'Server rank', 'Server-Rang'), sp ? '#' + sp.rang : T('hors top 100', 'outside top 100', 'außerhalb Top 100'), T('puissance personnelle', 'personal power', 'persönliche Macht')),
-    rfgTuile(T('Éliminations', 'Kills', 'Abschüsse'), sk ? rfg.fmt(sk.valeur, 'm') : moi.eliminations != null ? rfg.fmt(moi.eliminations, 'm') : '—', sk ? '#' + sk.rang + ' ' + T('du serveur', 'on the server', 'auf dem Server') : T('hors top 100', 'outside top 100', 'außerhalb Top 100')),
+    rfgTuile(T('Éliminations', 'Kills', 'Abschüsse'), moi.eliminations != null ? rfg.fmt(moi.eliminations, 'm') : sk ? rfg.fmt(sk.valeur, 'm') : '—',
+      (moi.var_eliminations ? rfg.signed(moi.var_eliminations, 'm') + ' · ' : '') + (moi.eliminations != null ? '#' + (gm.data.filter((m) => (m.eliminations || 0) > moi.eliminations).length + 1) + ' ' + T('dans DiDe', 'in DiDe', 'in DiDe') : '') + (sk ? ' · #' + sk.rang + ' ' + T('serveur', 'server', 'Server') : '')),
     rfgTuile(T('Piège Léviathan', 'Leviathan Trap', 'Leviathan-Falle'), lev ? lev.participations + ' ' + T('sur', 'of', 'von') + ' ' + lev.eligibles : '—', lev && lev.serie ? T('série en cours : ', 'current streak: ', 'aktuelle Serie: ') + lev.serie : T('participations', 'participations', 'Teilnahmen')),
     rfgTuile(T('Meilleurs dégâts', 'Best damage', 'Bester Schaden'), lev && lev.meilleurs_degats ? rfg.fmt(lev.meilleurs_degats, 'm') : '—', T('sur un piège', 'in one trap', 'in einer Falle')));
   el.append(tiles);
@@ -1981,14 +1983,16 @@ dash.draw('records', (el) => {
   if (gp.status !== 'ok' || ga.status !== 'ok') { el.classList.add('dash-skeleton'); return; }
   el.classList.remove('dash-skeleton');
   const ev = ge.status === 'ok' ? ge.data.filter((r) => r.type === 'Piège Léviathan' && r.participe) : [];
-  const srv = gv.status === 'ok' ? gv.data : [];
-  const kills = srv.filter((r) => r.classement === 'eliminations' && r.alliance === 'DiDe');
+  const gmb = dash.data('membres'), mb = gmb.status === 'ok' ? gmb.data : [];
+  const kills = mb.filter((m) => m.eliminations != null).sort((a, b) => b.eliminations - a.eliminations);
+  const hausse = mb.filter((m) => m.var_eliminations > 0).sort((a, b) => b.var_eliminations - a.var_eliminations);
   const defs = [
     ['🚀', T('Plus grosse progression sur 7 jours', 'Biggest 7-day growth', 'Größter Zuwachs in 7 Tagen'), [...gp.data].sort((a, b) => b.gain - a.gain).slice(0, 3).map((p) => [p.membre, rfg.signed(p.gain, 'm')])],
     ['⚡', T('Plus gros bond en un jour', 'Biggest one-day jump', 'Größter Sprung an einem Tag'), [...gp.data].sort((a, b) => b.saut_jour - a.saut_jour).slice(0, 3).map((p) => [p.membre, rfg.signed(p.saut_jour, 'm')])],
     ['🐙', T('Meilleurs dégâts sur un Léviathan', 'Best damage in one Leviathan', 'Bester Schaden an einem Leviathan'), [...ev].sort((a, b) => b.score - a.score).slice(0, 3).map((r) => [r.membre, rfg.fmt(r.score, 'm') + ' · ' + rfgCourt(r.date)])],
     ['🔥', T('Plus longue série de Pièges', 'Longest Trap streak', 'Längste Fallen-Serie'), [...ga.data].sort((a, b) => b.meilleure_serie - a.meilleure_serie || b.puissance - a.puissance).slice(0, 3).map((a) => [a.membre, a.meilleure_serie + ' ' + T('d\'affilée', 'in a row', 'in Folge')])],
-    ['⚔️', T('Éliminations (serveur)', 'Kills (server)', 'Abschüsse (Server)'), kills.slice(0, 3).map((r) => [r.nom, rfg.fmt(r.valeur, 'm') + ' · #' + r.rang])],
+    ['⚔️', T('Le plus d\'éliminations', 'Most kills', 'Meiste Abschüsse'), kills.slice(0, 3).map((m) => [m.membre, rfg.fmt(m.eliminations, 'm')])],
+    ['💥', T('Plus forte hausse d\'éliminations (dernier relevé)', 'Biggest kill gain (last survey)', 'Größter Abschuss-Zuwachs (letzte Erfassung)'), hausse.slice(0, 3).map((m) => [m.membre, rfg.signed(m.var_eliminations, 'm')])],
   ];
   const grille = rfgEl('div', 'rec-grille');
   for (const [ic, titre, top] of defs) {
@@ -2126,8 +2130,9 @@ dash.draw('gazette', (el) => {
   const s1 = rfgEl('div', 'gz-sous'); s1.append(B('L\'hebdo de l\'alliance', 'Die Allianz-Wochenzeitung')); mast.append(s1);
   g.append(mast);
   const srv = gv.status === 'ok' ? gv.data : [];
-  const rangAll = srv.find((r) => r.classement === 'alliance_puissance' && r.alliance === 'DiDe');
-  const kAll = srv.find((r) => r.classement === 'alliance_eliminations' && r.alliance === 'DiDe');
+  const srvD = rfgSrvDernier(srv);
+  const rangAll = srvD.find((r) => r.classement === 'alliance_puissance' && r.alliance === 'DiDe');
+  const kAll = srvD.find((r) => r.classement === 'alliance_eliminations' && r.alliance === 'DiDe');
   const kpis = rfgEl('div', 'gz-kpis');
   const K = (v, fr, de, sous) => { const c = rfgEl('div', 'gz-k'); c.append(rfgEl('b', '', v), B(fr, de)); if (sous) c.append(rfgEl('i', '', sous)); kpis.append(c); };
   K(String(d.membres), 'membres', 'Mitglieder', d.membres - base.membres ? rfg.signed(d.membres - base.membres, 'int') : '');
