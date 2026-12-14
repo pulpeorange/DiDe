@@ -526,7 +526,7 @@ window.dash = (() => {
   <section class="card">
     <h2 class="ancre" id="progres"><span class="t-fr">Mes progrès</span><span class="t-en">My progress</span><span class="t-de">Mein Fortschritt</span></h2>
     <p class="note"><span class="t-fr">Ta page perso : choisis ton pseudo une fois, le site s'en souvient sur ton téléphone ou ton PC.</span><span class="t-en">Your personal page: pick your name once and the site remembers it on your phone or PC.</span><span class="t-de">Deine persönliche Seite: Wähle einmal deinen Namen, die Seite merkt ihn sich auf Handy oder PC.</span></p>
-    <div class="ev-vue" data-draw="progres" data-source="membres lev_assiduite progression7 series serveur"></div>
+    <div class="ev-vue" data-draw="progres" data-source="membres lev_assiduite progression7 series serveur territoires"></div>
   </section>
 
   <section class="card">
@@ -645,7 +645,7 @@ window.dash = (() => {
   <section class="card">
     <h2 class="ancre" id="serveur"><span class="t-fr">Classements du serveur</span><span class="t-en">Server rankings</span><span class="t-de">Server-Ranglisten</span></h2>
     <p class="note"><span class="t-fr">Lus dans le jeu (Profil &gt; Classements, zone maritime actuelle) : où se situe DiDe face aux autres alliances, et nos joueurs dans le top 100.</span><span class="t-en">Read in the game (Profile &gt; Rankings, current sea zone): where DiDe stands against other alliances, and our players in the top 100.</span><span class="t-de">Im Spiel gelesen (Profil &gt; Ranglisten, aktuelle Seezone): wo DiDe im Vergleich steht und unsere Spieler in den Top 100.</span></p>
-    <div class="ev-vue" data-draw="serveur" data-source="serveur"></div>
+    <div class="ev-vue" data-draw="serveur" data-source="serveur territoires"></div>
   </section>
 
   <section class="card">
@@ -708,7 +708,7 @@ window.dash = (() => {
     <h2 class="ancre" id="gazette"><span class="t-fr">La Gazette de la semaine</span><span class="t-en">The weekly Gazette</span><span class="t-de">Die Wochenzeitung</span></h2>
     <p class="note"><span class="t-fr">Le résumé des 7 derniers jours en allemand et en français, à exporter en image pour le chat du jeu ou Discord.</span><span class="t-en">The last 7 days in German and French, to export as an image for the in-game chat or Discord.</span><span class="t-de">Die letzten 7 Tage auf Deutsch und Französisch, als Bild für den Spiel-Chat oder Discord.</span></p>
     <div class="gz-outils"><button type="button" class="btn3d gazette-export">🖼️ <span class="t-fr">Exporter la gazette en image</span><span class="t-en">Export the gazette as an image</span><span class="t-de">Zeitung als Bild exportieren</span></button></div>
-    <div data-draw="gazette" data-source="dernier synthese progression7 ev_resume evenements serveur releves lev_assiduite"></div>
+    <div data-draw="gazette" data-source="dernier synthese progression7 ev_resume evenements serveur releves lev_assiduite territoires"></div>
   </section>
 
   <p class="pied"><span class="t-fr">Relevé automatique chaque jour à 17h · Données lues dans l'écran Membres de l'alliance · Puissances arrondies à 0,1 M</span><span class="t-en">Automatic survey every day at 5 pm (Paris time) · Data read from the alliance Members screen · Power rounded to 0.1 M</span><span class="t-de">Automatische Erfassung täglich um 17 Uhr (Pariser Zeit) · Daten aus dem Mitgliederbildschirm der Allianz · Macht auf 0,1 M gerundet</span></p>
@@ -1639,6 +1639,7 @@ document.querySelectorAll('.fiche-export').forEach((b) => b.addEventListener('cl
 }));
 
 /* ====== Nouveautés : thème néon, Mes progrès, Léviathan, Officiers, Records, Serveur, Carte, Gazette ====== */
+window.rfgTag = () => { const g = dash.data('territoires'); if (g.status === 'ok' && g.data.length) { const d = g.data.reduce((m, r) => r.date > m ? r.date : m, ''); const r = g.data.find((x) => x.date === d && x.statut === 'Notre alliance'); if (r) return r.alliance; } return 'DiDe'; };
 const rfgSrvDernier = (srv) => { const d = {}; for (const r of srv) if (!d[r.classement] || r.date > d[r.classement]) d[r.classement] = r.date; return srv.filter((r) => r.date === d[r.classement]); };
 const T = (fr, en, de) => { const l = rfg.lang(); return l === 'en' ? en : l === 'de' ? de : fr; };
 const rfgJour = (s, n) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
@@ -1768,8 +1769,8 @@ dash.draw('progres', (el) => {
   const prog = gp.status === 'ok' ? gp.data : [], pi = prog.findIndex((p) => p.membre === moi.membre), pr = prog[pi];
   const lev = ga.status === 'ok' ? ga.data.find((a) => a.membre === moi.membre) : null;
   const srv = rfgSrvDernier(gv.status === 'ok' ? gv.data : []);
-  const sp = srv.find((r) => r.classement === 'puissance' && r.alliance === 'DiDe' && r.nom === moi.membre);
-  const sk = srv.find((r) => r.classement === 'eliminations' && r.alliance === 'DiDe' && r.nom === moi.membre);
+  const sp = srv.find((r) => r.classement === 'puissance' && r.alliance === rfgTag() && r.nom === moi.membre);
+  const sk = srv.find((r) => r.classement === 'eliminations' && r.alliance === rfgTag() && r.nom === moi.membre);
   const tiles = rfgEl('div', 'ev-tete');
   tiles.append(
     rfgTuile(T('Puissance', 'Power', 'Macht'), rfg.fmt(moi.puissance, 'm'), '#' + rangAll + ' ' + T('sur', 'of', 'von') + ' ' + tri.length + ' ' + T('dans DiDe', 'in DiDe', 'in DiDe')),
@@ -2018,7 +2019,7 @@ dash.draw('serveur', (el) => {
   const dateDe = (c) => g.data.filter((r) => r.classement === c).reduce((m, r) => r.date > m ? r.date : m, '');
   const de = (c) => { const d = dateDe(c); return g.data.filter((r) => r.classement === c && r.date === d); };
   el.append(rfgEl('p', 'note', T('Classements de la zone maritime #17 relevés le ', 'Sea Zone #17 rankings recorded on ', 'Ranglisten der Seezone #17, erfasst am ') + rfg.dateFr(date) + '.'));
-  const coul = (a) => a === 'DiDe' ? 'dide' : a === 'moon' ? 'moon' : '';
+  const coul = (a) => a === rfgTag() ? 'dide' : a === 'moon' ? 'moon' : '';
   const barres = (titre, c, f) => {
     const box = rfgEl('div', 'srv-bloc'); box.append(rfgEl('h3', '', titre));
     const lst = de(c), max = Math.max(...lst.map((r) => r.valeur));
@@ -2039,8 +2040,8 @@ dash.draw('serveur', (el) => {
   const chips = rfgEl('div', 'chips');
   parAll.forEach(([a, n]) => chips.append(rfgEl('span', 'chip ' + coul(a), '[' + a + '] ' + n)));
   el.append(h, chips);
-  const nos = pp.filter((r) => r.alliance === 'DiDe');
-  const kmap = new Map(pk.filter((r) => r.alliance === 'DiDe').map((r) => [r.nom, r]));
+  const nos = pp.filter((r) => r.alliance === rfgTag());
+  const kmap = new Map(pk.filter((r) => r.alliance === rfgTag()).map((r) => [r.nom, r]));
   const noms = [...new Set([...nos.map((r) => r.nom), ...kmap.keys()])];
   const h2 = rfgEl('h3', 'sous', T('Nos joueurs classés sur le serveur', 'Our players ranked on the server', 'Unsere Spieler in den Server-Ranglisten'));
   const box = rfgEl('div', 'tbox'), t = rfgEl('table'), th = rfgEl('thead'), tr0 = rfgEl('tr');
@@ -2060,7 +2061,7 @@ dash.draw('serveur', (el) => {
     const lst = de(c); if (!lst.length) continue;
     const card = rfgEl('div', 'rec-carte'); card.append(rfgEl('h3', '', titre));
     const ol = rfgEl('ol', 'rec-top');
-    lst.filter((r) => r.rang <= 3 || r.alliance === 'DiDe').forEach((r) => { const li = rfgEl('li', r.alliance === 'DiDe' ? 'dide' : ''); li.append(rfgEl('span', 'medaille ' + (r.rang <= 3 ? 'm' + r.rang : ''), String(r.rang)), rfgEl('span', 'rec-nom', '[' + r.alliance + '] ' + r.nom), rfgEl('b', '', rfg.fmt(r.valeur, f))); ol.append(li); });
+    lst.filter((r) => r.rang <= 3 || r.alliance === rfgTag()).forEach((r) => { const li = rfgEl('li', r.alliance === rfgTag() ? 'dide' : ''); li.append(rfgEl('span', 'medaille ' + (r.rang <= 3 ? 'm' + r.rang : ''), String(r.rang)), rfgEl('span', 'rec-nom', '[' + r.alliance + '] ' + r.nom), rfgEl('b', '', rfg.fmt(r.valeur, f))); ol.append(li); });
     card.append(ol); podiums.append(card);
   }
   const h3 = rfgEl('h3', 'sous', T('Autres classements (top 10 et nos joueurs visibles)', 'Other rankings (top 10 and our visible players)', 'Weitere Ranglisten (Top 10 und unsere sichtbaren Spieler)'));
@@ -2131,8 +2132,8 @@ dash.draw('gazette', (el) => {
   g.append(mast);
   const srv = gv.status === 'ok' ? gv.data : [];
   const srvD = rfgSrvDernier(srv);
-  const rangAll = srvD.find((r) => r.classement === 'alliance_puissance' && r.alliance === 'DiDe');
-  const kAll = srvD.find((r) => r.classement === 'alliance_eliminations' && r.alliance === 'DiDe');
+  const rangAll = srvD.find((r) => r.classement === 'alliance_puissance' && r.alliance === rfgTag());
+  const kAll = srvD.find((r) => r.classement === 'alliance_eliminations' && r.alliance === rfgTag());
   const kpis = rfgEl('div', 'gz-kpis');
   const K = (v, fr, de, sous) => { const c = rfgEl('div', 'gz-k'); c.append(rfgEl('b', '', v), B(fr, de)); if (sous) c.append(rfgEl('i', '', sous)); kpis.append(c); };
   K(String(d.membres), 'membres', 'Mitglieder', d.membres - base.membres ? rfg.signed(d.membres - base.membres, 'int') : '');
