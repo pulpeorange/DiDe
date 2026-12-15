@@ -314,6 +314,21 @@
    "score_alliance": 163669,
    "score_adverse": 336388,
    "palier": "Argent I"
+  },
+  {
+   "evenement": "LEV-2026-12-15",
+   "type": "Piège Léviathan",
+   "date": "2026-12-15",
+   "titre": "Piège Léviathan du 15/12",
+   "total": 1344263392,
+   "unite": "Dégâts infligés",
+   "participants": 80,
+   "inscrits": null,
+   "resultat": null,
+   "adversaire": null,
+   "score_alliance": null,
+   "score_adverse": null,
+   "palier": null
   }
  ]
 }
