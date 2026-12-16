@@ -329,6 +329,21 @@
    "score_alliance": null,
    "score_adverse": null,
    "palier": null
+  },
+  {
+   "evenement": "LEV-2026-12-16",
+   "type": "Piège Léviathan",
+   "date": "2026-12-16",
+   "titre": "Piège Léviathan du 16/12",
+   "total": 1347383673,
+   "unite": "Dégâts infligés",
+   "participants": 86,
+   "inscrits": null,
+   "resultat": null,
+   "adversaire": null,
+   "score_alliance": null,
+   "score_adverse": null,
+   "palier": null
   }
  ]
 }
