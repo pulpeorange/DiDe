@@ -557,6 +557,14 @@ window.dash = (() => {
   .gz-bloc h4 { color: #f1dcaa; font-family: "Cinzel", Georgia, serif; }
   .gz-k i, .gz-ol b, .gz .up { color: #6fd8a0; } .gz .down { color: #e8585c; }
   .gz-pied { color: #a7b4b1; border-top-color: rgba(224, 176, 79, .25); }
+  /* Export PNG (html2canvas ne gère pas le texte en dégradé) : couleurs pleines */
+  .rfg .export-en-cours .kpi-v, .rfg .export-en-cours .cl-score b, .rfg .export-en-cours h1 { background: none !important; -webkit-background-clip: border-box !important; background-clip: border-box !important;
+    color: #e0b04f !important; -webkit-text-fill-color: currentColor; filter: none !important; text-shadow: 0 2px 0 #000; }
+  .rfg .export-en-cours .ev-tete .card:nth-child(2n) .kpi-v, .rfg .export-en-cours .tiles .card:nth-child(2n) .kpi-v { color: #8fd6d9 !important; }
+  .rfg .export-en-cours .ev-tete .card:nth-child(3n) .kpi-v, .rfg .export-en-cours .tiles .card:nth-child(3n) .kpi-v { color: #e8585c !important; }
+  .rfg .fiche.export-en-cours .card { background: #13252e; border: 1px solid rgba(224, 176, 79, .35); }
+  .rfg .fiche.export-en-cours .fiche-nom { color: #f1dcaa; }
+  .rfg .fiche.export-en-cours .kpi-v { font-size: 2rem !important; white-space: nowrap; }
 </style>
 
 <div class="rfg">
@@ -1717,7 +1725,7 @@ document.querySelectorAll('.fiche-export').forEach((b) => b.addEventListener('cl
     const etroit = fiche.clientWidth < 900;
     if (etroit) { fiche.style.width = '1040px'; fiche.style.maxWidth = 'none'; dash.draw('fiche-courbe'); }
     await new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok)));
-    const canvas = await h2c(fiche, {backgroundColor: '#0b3448', scale: 2, useCORS: true, logging: false, windowWidth: Math.max(window.innerWidth, 1200)});
+    const canvas = await h2c(fiche, {backgroundColor: '#0a141b', scale: 2, useCORS: true, logging: false, windowWidth: Math.max(window.innerWidth, 1200)});
     const blob = await new Promise((ok) => canvas.toBlob(ok, 'image/png'));
     const fichier = 'INK-fiche-' + nom.normalize('NFKD').replace(/[^\w-]+/g, '_').replace(/^_+|_+$/g, '') + '.png';
     const lien = document.createElement('a');
@@ -2275,7 +2283,7 @@ document.querySelectorAll('.gazette-export').forEach((b) => b.addEventListener('
   try {
     const h2c = await rfgChargerH2C();
     await new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok)));
-    const canvas = await h2c(clone, {backgroundColor: '#06212e', scale: 1, width: 1080, windowWidth: 1200, logging: false});
+    const canvas = await h2c(clone, {backgroundColor: '#050b10', scale: 1, width: 1080, windowWidth: 1200, logging: false});
     const blob = await new Promise((ok) => canvas.toBlob(ok, 'image/png'));
     const d = (dash.data('dernier').data[0] || {}).date || 'semaine';
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'INK-gazette-' + d + '.png';
