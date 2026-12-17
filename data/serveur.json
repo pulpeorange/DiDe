@@ -19871,6 +19871,2014 @@
    "alliance": "INK",
    "nom": "Pulpeorange",
    "valeur": 14884760
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 1,
+   "alliance": "INK",
+   "nom": "KrakenSkulls",
+   "valeur": 3654753169
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 2,
+   "alliance": "DOM",
+   "nom": "DOMUS",
+   "valeur": 3177971105
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 3,
+   "alliance": "UTW",
+   "nom": "United Warriors",
+   "valeur": 2535891166
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 4,
+   "alliance": "Pos",
+   "nom": "Poseidon",
+   "valeur": 2212257745
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 5,
+   "alliance": "SOS",
+   "nom": "Soul Seekers",
+   "valeur": 1815913895
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 6,
+   "alliance": "cze",
+   "nom": "Czech Survivor",
+   "valeur": 1305289123
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 7,
+   "alliance": "RFG",
+   "nom": "Le ReFuGe",
+   "valeur": 1269232122
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 8,
+   "alliance": "AFR",
+   "nom": "lantique",
+   "valeur": 1092417397
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 9,
+   "alliance": "WAR",
+   "nom": "War machine",
+   "valeur": 722257109
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_puissance",
+   "rang": 10,
+   "alliance": "MooN",
+   "nom": "EarthMoon2",
+   "valeur": 345513972
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 1,
+   "alliance": "INK",
+   "nom": "KrakenSkulls",
+   "valeur": 364507294
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 2,
+   "alliance": "UTW",
+   "nom": "United Warriors",
+   "valeur": 322643179
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 3,
+   "alliance": "DOM",
+   "nom": "DOMUS",
+   "valeur": 273798541
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 4,
+   "alliance": "Pos",
+   "nom": "Poseidon",
+   "valeur": 207452193
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 5,
+   "alliance": "cze",
+   "nom": "Czech Survivor",
+   "valeur": 67482290
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 6,
+   "alliance": "SOS",
+   "nom": "Soul Seekers",
+   "valeur": 52528606
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 7,
+   "alliance": "AFR",
+   "nom": "lantique",
+   "valeur": 29689734
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 8,
+   "alliance": "RFG",
+   "nom": "Le ReFuGe",
+   "valeur": 23164127
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 9,
+   "alliance": "moon",
+   "nom": "EarthMoon",
+   "valeur": 7019982
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "alliance_eliminations",
+   "rang": 10,
+   "alliance": "WAR",
+   "nom": "War machine",
+   "valeur": 4842082
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 1,
+   "alliance": "UTW",
+   "nom": "Ultimo",
+   "valeur": 143224479
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 2,
+   "alliance": "INK",
+   "nom": "GOA",
+   "valeur": 90413680
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 3,
+   "alliance": "UTW",
+   "nom": "Jommander",
+   "valeur": 77741697
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 4,
+   "alliance": "DOM",
+   "nom": "intranoo",
+   "valeur": 77716787
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 5,
+   "alliance": "INK",
+   "nom": "UNOZERO",
+   "valeur": 76687668
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 6,
+   "alliance": "UTW",
+   "nom": "Starrie",
+   "valeur": 75530629
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 7,
+   "alliance": "INK",
+   "nom": "mystery",
+   "valeur": 75480863
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 8,
+   "alliance": "INK",
+   "nom": "BoojayMaximus",
+   "valeur": 73883885
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 9,
+   "alliance": "INK",
+   "nom": "J0Y",
+   "valeur": 72126061
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 10,
+   "alliance": "UTW",
+   "nom": "NaD",
+   "valeur": 68889749
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 11,
+   "alliance": "INK",
+   "nom": "Thommer",
+   "valeur": 67997883
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 12,
+   "alliance": "INK",
+   "nom": "JohnGotti",
+   "valeur": 67691603
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 13,
+   "alliance": "UTW",
+   "nom": "Mu Xin",
+   "valeur": 67683531
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 14,
+   "alliance": "INK",
+   "nom": "George",
+   "valeur": 66359126
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 15,
+   "alliance": "UTW",
+   "nom": "0ne-love",
+   "valeur": 66286766
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 16,
+   "alliance": "DOM",
+   "nom": "Şéβ",
+   "valeur": 66066229
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 17,
+   "alliance": "INK",
+   "nom": "Pulpeorange",
+   "valeur": 66012196
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 18,
+   "alliance": "",
+   "nom": "Iquit",
+   "valeur": 63395422
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 19,
+   "alliance": "INK",
+   "nom": "MuzanOx",
+   "valeur": 62821804
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 20,
+   "alliance": "Pos",
+   "nom": "wolfe",
+   "valeur": 62403097
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 21,
+   "alliance": "DOM",
+   "nom": "QUEEN",
+   "valeur": 59873820
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 22,
+   "alliance": "",
+   "nom": "Bye",
+   "valeur": 59761541
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 23,
+   "alliance": "INK",
+   "nom": "MK02",
+   "valeur": 59265622
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 24,
+   "alliance": "UTW",
+   "nom": "Allinee",
+   "valeur": 58274179
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 25,
+   "alliance": "Pos",
+   "nom": "Ori",
+   "valeur": 57452406
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 26,
+   "alliance": "Pos",
+   "nom": "Blu Bear™",
+   "valeur": 56810902
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 27,
+   "alliance": "DOM",
+   "nom": "Shad",
+   "valeur": 55798918
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 28,
+   "alliance": "INK",
+   "nom": "Rogue",
+   "valeur": 55382683
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 29,
+   "alliance": "INK",
+   "nom": "Simi Xiamara",
+   "valeur": 55214119
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 30,
+   "alliance": "INK",
+   "nom": "OH TOPSEA",
+   "valeur": 54589991
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 31,
+   "alliance": "cze",
+   "nom": "SusiqCZ",
+   "valeur": 54386567
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 32,
+   "alliance": "Pos",
+   "nom": "Uther",
+   "valeur": 54177937
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 33,
+   "alliance": "DOM",
+   "nom": "Eric I",
+   "valeur": 53698108
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 34,
+   "alliance": "DOM",
+   "nom": "Maximus888",
+   "valeur": 53572877
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 35,
+   "alliance": "INK",
+   "nom": "KatPoet",
+   "valeur": 52172640
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 36,
+   "alliance": "INK",
+   "nom": "Ressy",
+   "valeur": 51800845
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 37,
+   "alliance": "cze",
+   "nom": "Kessi",
+   "valeur": 51148302
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 38,
+   "alliance": "cze",
+   "nom": "Radobyhrac",
+   "valeur": 50827580
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 39,
+   "alliance": "INK",
+   "nom": "Neo",
+   "valeur": 50518850
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 40,
+   "alliance": "INK",
+   "nom": "Bidenad",
+   "valeur": 49465848
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 41,
+   "alliance": "UTW",
+   "nom": "Ratchet",
+   "valeur": 49026006
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 42,
+   "alliance": "DOM",
+   "nom": "Tangerina",
+   "valeur": 48662565
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 43,
+   "alliance": "DOM",
+   "nom": "Astaroth81",
+   "valeur": 48279219
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 44,
+   "alliance": "DOM",
+   "nom": "DAMON GHOST",
+   "valeur": 48206630
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 45,
+   "alliance": "",
+   "nom": "lunar eclipse",
+   "valeur": 48133287
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 46,
+   "alliance": "DOM",
+   "nom": "Balrog53",
+   "valeur": 48096843
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 47,
+   "alliance": "UTW",
+   "nom": "Cindz",
+   "valeur": 47954829
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 48,
+   "alliance": "INK",
+   "nom": "Felix 123",
+   "valeur": 47934604
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 49,
+   "alliance": "Pos",
+   "nom": "Kushieeeee",
+   "valeur": 47730381
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 50,
+   "alliance": "INK",
+   "nom": "Flixi",
+   "valeur": 47452014
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 51,
+   "alliance": "RFG",
+   "nom": "Pétra",
+   "valeur": 47426811
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 52,
+   "alliance": "INK",
+   "nom": "DZKARMA",
+   "valeur": 47383812
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 53,
+   "alliance": "INK",
+   "nom": "Maxie",
+   "valeur": 47081294
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 54,
+   "alliance": "INK",
+   "nom": "MEGANSSS",
+   "valeur": 46758919
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 55,
+   "alliance": "DOM",
+   "nom": "Belse",
+   "valeur": 46464151
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 56,
+   "alliance": "DOM",
+   "nom": "Cissou120582",
+   "valeur": 46285224
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 57,
+   "alliance": "DOM",
+   "nom": "Octopus Paolo66",
+   "valeur": 46214049
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 58,
+   "alliance": "UTW",
+   "nom": "ASMODEUS",
+   "valeur": 45813449
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 59,
+   "alliance": "UTW",
+   "nom": "Kuwait94",
+   "valeur": 45614672
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 60,
+   "alliance": "INK",
+   "nom": "Acileo",
+   "valeur": 45201513
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 61,
+   "alliance": "DOM",
+   "nom": "Mutsarello",
+   "valeur": 44747598
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 62,
+   "alliance": "DOM",
+   "nom": "FraSec",
+   "valeur": 44726273
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 63,
+   "alliance": "UTW",
+   "nom": "Caviar",
+   "valeur": 44681325
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 64,
+   "alliance": "INK",
+   "nom": "Robidolac",
+   "valeur": 44515448
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 65,
+   "alliance": "DOM",
+   "nom": "Aguirrito",
+   "valeur": 43949474
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 66,
+   "alliance": "cze",
+   "nom": "Jane",
+   "valeur": 43868998
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 67,
+   "alliance": "INK",
+   "nom": "Origami",
+   "valeur": 43861189
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 68,
+   "alliance": "UTW",
+   "nom": "K1t4Th3N4b",
+   "valeur": 43821120
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 69,
+   "alliance": "",
+   "nom": "I Love Rtd",
+   "valeur": 43636000
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 70,
+   "alliance": "UTW",
+   "nom": "Glitterfart",
+   "valeur": 43464921
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 71,
+   "alliance": "DOM",
+   "nom": "Yog-Sothoth",
+   "valeur": 43300132
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 72,
+   "alliance": "UTW",
+   "nom": "Huntress",
+   "valeur": 43299602
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 73,
+   "alliance": "",
+   "nom": "Mohug61",
+   "valeur": 42869534
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 74,
+   "alliance": "Pos",
+   "nom": "SaharaRose",
+   "valeur": 42713894
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 75,
+   "alliance": "UTW",
+   "nom": "Tombak",
+   "valeur": 42648780
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 76,
+   "alliance": "INK",
+   "nom": "Miyake",
+   "valeur": 42640884
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 77,
+   "alliance": "UTW",
+   "nom": "Rafach",
+   "valeur": 42527810
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 78,
+   "alliance": "UTW",
+   "nom": "Ahab",
+   "valeur": 42419765
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 79,
+   "alliance": "cze",
+   "nom": "Bledule",
+   "valeur": 42410236
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 80,
+   "alliance": "DOM",
+   "nom": "乂Sushiron乂",
+   "valeur": 42378358
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 81,
+   "alliance": "Pos",
+   "nom": "ELF Sukar",
+   "valeur": 42154358
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 82,
+   "alliance": "",
+   "nom": "Jim beam",
+   "valeur": 42143256
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 83,
+   "alliance": "DOM",
+   "nom": "Idea",
+   "valeur": 42132293
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 84,
+   "alliance": "INK",
+   "nom": "Flapjack",
+   "valeur": 42046932
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 85,
+   "alliance": "DOM",
+   "nom": "Akis",
+   "valeur": 41781095
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 86,
+   "alliance": "UTW",
+   "nom": "Susan",
+   "valeur": 41775913
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 87,
+   "alliance": "SOS",
+   "nom": "Soul Reaper",
+   "valeur": 41512228
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 88,
+   "alliance": "UTW",
+   "nom": "Edge33",
+   "valeur": 41386448
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 89,
+   "alliance": "moon",
+   "nom": "Lion",
+   "valeur": 41281126
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 90,
+   "alliance": "AFR",
+   "nom": "Laodameialux57",
+   "valeur": 41217568
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 91,
+   "alliance": "INK",
+   "nom": "ChrisJordian",
+   "valeur": 41121032
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 92,
+   "alliance": "Pos",
+   "nom": "KYUBi",
+   "valeur": 41056740
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 93,
+   "alliance": "UTW",
+   "nom": "Gz",
+   "valeur": 40812420
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 94,
+   "alliance": "INK",
+   "nom": "Serpent 41",
+   "valeur": 40699604
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 95,
+   "alliance": "UTW",
+   "nom": "caseyyy",
+   "valeur": 40684658
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 96,
+   "alliance": "UTW",
+   "nom": "KING BLACK",
+   "valeur": 40492812
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 97,
+   "alliance": "DOM",
+   "nom": "ig7",
+   "valeur": 40236490
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 98,
+   "alliance": "Pos",
+   "nom": "wei",
+   "valeur": 40213304
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 99,
+   "alliance": "UTW",
+   "nom": "SatoruGojo",
+   "valeur": 40043176
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "puissance",
+   "rang": 100,
+   "alliance": "UTW",
+   "nom": "Richard92",
+   "valeur": 39772146
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 1,
+   "alliance": "UTW",
+   "nom": "Ultimo",
+   "valeur": 71766153
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 2,
+   "alliance": "INK",
+   "nom": "GOA",
+   "valeur": 39994218
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 3,
+   "alliance": "UTW",
+   "nom": "Grimreaper79",
+   "valeur": 30956791
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 4,
+   "alliance": "DOM",
+   "nom": "intranoo",
+   "valeur": 28868514
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 5,
+   "alliance": "Pos",
+   "nom": "Blu Bear™",
+   "valeur": 27958482
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 6,
+   "alliance": "INK",
+   "nom": "George",
+   "valeur": 25432562
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 7,
+   "alliance": "",
+   "nom": "Iquit",
+   "valeur": 22038797
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 8,
+   "alliance": "INK",
+   "nom": "J0Y",
+   "valeur": 21785319
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 9,
+   "alliance": "DOM",
+   "nom": "Şéβ",
+   "valeur": 21587472
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 10,
+   "alliance": "Pos",
+   "nom": "Uther",
+   "valeur": 21127839
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 11,
+   "alliance": "INK",
+   "nom": "Thommer",
+   "valeur": 20214243
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 12,
+   "alliance": "INK",
+   "nom": "Pulpeorange",
+   "valeur": 19808813
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 13,
+   "alliance": "UTW",
+   "nom": "Allinee",
+   "valeur": 18852717
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 14,
+   "alliance": "UTW",
+   "nom": "NaD",
+   "valeur": 17552032
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 15,
+   "alliance": "INK",
+   "nom": "JohnGotti",
+   "valeur": 17518025
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 16,
+   "alliance": "Pos",
+   "nom": "wolfe",
+   "valeur": 17349025
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 17,
+   "alliance": "DOM",
+   "nom": "DAMON GHOST",
+   "valeur": 16298034
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 18,
+   "alliance": "DOM",
+   "nom": "Maximus888",
+   "valeur": 15043026
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 19,
+   "alliance": "UTW",
+   "nom": "Mu Xin",
+   "valeur": 14422707
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 20,
+   "alliance": "",
+   "nom": "ELF GOKU",
+   "valeur": 14166866
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 21,
+   "alliance": "INK",
+   "nom": "Rogue",
+   "valeur": 14062474
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 22,
+   "alliance": "UTW",
+   "nom": "Gz",
+   "valeur": 13381591
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 23,
+   "alliance": "DOM",
+   "nom": "Aguirrito",
+   "valeur": 12557007
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 24,
+   "alliance": "",
+   "nom": "FuzzyNut",
+   "valeur": 12534429
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 25,
+   "alliance": "Pos",
+   "nom": "Kushieeeee",
+   "valeur": 12512147
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 26,
+   "alliance": "cze",
+   "nom": "Radobyhrac",
+   "valeur": 12416422
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 27,
+   "alliance": "DOM",
+   "nom": "Astaroth81",
+   "valeur": 12370270
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 28,
+   "alliance": "DOM",
+   "nom": "FraSec",
+   "valeur": 12077669
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 29,
+   "alliance": "UTW",
+   "nom": "Jommander",
+   "valeur": 11966578
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 30,
+   "alliance": "UTW",
+   "nom": "gagi",
+   "valeur": 11862790
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 31,
+   "alliance": "INK",
+   "nom": "brunokelly",
+   "valeur": 11518909
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 32,
+   "alliance": "DOM",
+   "nom": "QUEEN",
+   "valeur": 11508139
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 33,
+   "alliance": "UTW",
+   "nom": "KING BLACK",
+   "valeur": 11483591
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 34,
+   "alliance": "Pos",
+   "nom": "wei",
+   "valeur": 11237970
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 35,
+   "alliance": "DOM",
+   "nom": "Belse",
+   "valeur": 11126029
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 36,
+   "alliance": "",
+   "nom": "Jim beam",
+   "valeur": 10692825
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 37,
+   "alliance": "DOM",
+   "nom": "Shad",
+   "valeur": 10224630
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 38,
+   "alliance": "DOM",
+   "nom": "Eric I",
+   "valeur": 9677146
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 39,
+   "alliance": "UTW",
+   "nom": "caseyyy",
+   "valeur": 9590151
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 40,
+   "alliance": "Pos",
+   "nom": "ELF Sukar",
+   "valeur": 9442612
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 41,
+   "alliance": "",
+   "nom": "Babu",
+   "valeur": 9344786
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 42,
+   "alliance": "UTW",
+   "nom": "Cindz",
+   "valeur": 9180069
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 43,
+   "alliance": "Pos",
+   "nom": "SaharaRose",
+   "valeur": 8728869
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 44,
+   "alliance": "INK",
+   "nom": "Wildsau",
+   "valeur": 8649117
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 45,
+   "alliance": "",
+   "nom": "Kyubi Drama",
+   "valeur": 8580621
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 46,
+   "alliance": "INK",
+   "nom": "Maxie",
+   "valeur": 8494362
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 47,
+   "alliance": "INK",
+   "nom": "mystery",
+   "valeur": 8472308
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 48,
+   "alliance": "INK",
+   "nom": "MK02",
+   "valeur": 8395033
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 49,
+   "alliance": "SOS",
+   "nom": "Crazy Luke",
+   "valeur": 8373789
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 50,
+   "alliance": "INK",
+   "nom": "BoojayMaximus",
+   "valeur": 8306635
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 51,
+   "alliance": "",
+   "nom": "Bye",
+   "valeur": 8179931
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 52,
+   "alliance": "",
+   "nom": "ELF VEGETA",
+   "valeur": 8169216
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 53,
+   "alliance": "DOM",
+   "nom": "ig7",
+   "valeur": 8087938
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 54,
+   "alliance": "UTW",
+   "nom": "hiroshi",
+   "valeur": 7868832
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 55,
+   "alliance": "INK",
+   "nom": "UNOZERO",
+   "valeur": 7796144
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 56,
+   "alliance": "",
+   "nom": "runyamz",
+   "valeur": 7724511
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 57,
+   "alliance": "",
+   "nom": "SCARFACE",
+   "valeur": 7537171
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 58,
+   "alliance": "INK",
+   "nom": "OH TOPSEA",
+   "valeur": 7515166
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 59,
+   "alliance": "UTW",
+   "nom": "Glitterfart",
+   "valeur": 7514237
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 60,
+   "alliance": "",
+   "nom": "lunar eclipse",
+   "valeur": 7425248
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 61,
+   "alliance": "INK",
+   "nom": "Felix 123",
+   "valeur": 7338487
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 62,
+   "alliance": "INK",
+   "nom": "Bidenad",
+   "valeur": 7292009
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 63,
+   "alliance": "Pos",
+   "nom": "Katossaurio",
+   "valeur": 7096207
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 64,
+   "alliance": "",
+   "nom": "Mohug61",
+   "valeur": 6917472
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 65,
+   "alliance": "INK",
+   "nom": "Flixi",
+   "valeur": 6762056
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 66,
+   "alliance": "SOS",
+   "nom": "GHOST REAPER",
+   "valeur": 6755898
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 67,
+   "alliance": "Pos",
+   "nom": "Shizu",
+   "valeur": 6635177
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 68,
+   "alliance": "cze",
+   "nom": "Kessi",
+   "valeur": 6456089
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 69,
+   "alliance": "Pos",
+   "nom": "ALFA",
+   "valeur": 6356011
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 70,
+   "alliance": "cze",
+   "nom": "Jane",
+   "valeur": 6338722
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 71,
+   "alliance": "cze",
+   "nom": "Bohem",
+   "valeur": 6336536
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 72,
+   "alliance": "INK",
+   "nom": "KatPoet",
+   "valeur": 6305307
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 73,
+   "alliance": "UTW",
+   "nom": "0ne-love",
+   "valeur": 6268744
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 74,
+   "alliance": "cze",
+   "nom": "wendis",
+   "valeur": 6217697
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 75,
+   "alliance": "INK",
+   "nom": "Ressy",
+   "valeur": 6165023
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 76,
+   "alliance": "INK",
+   "nom": "BiteMeBaby",
+   "valeur": 6137601
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 77,
+   "alliance": "INK",
+   "nom": "Sally",
+   "valeur": 6084948
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 78,
+   "alliance": "DOM",
+   "nom": "jmjs",
+   "valeur": 5910643
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 79,
+   "alliance": "Pos",
+   "nom": "solar",
+   "valeur": 5904294
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 80,
+   "alliance": "",
+   "nom": "kais",
+   "valeur": 5850035
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 81,
+   "alliance": "INK",
+   "nom": "LIZZARD",
+   "valeur": 5836651
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 82,
+   "alliance": "",
+   "nom": "I Love Rtd",
+   "valeur": 5792094
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 83,
+   "alliance": "INK",
+   "nom": "Simi Xiamara",
+   "valeur": 5690029
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 84,
+   "alliance": "Pos",
+   "nom": "KYUBi",
+   "valeur": 5645691
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 85,
+   "alliance": "DOM",
+   "nom": "Balrog53",
+   "valeur": 5593791
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 86,
+   "alliance": "Pos",
+   "nom": "Fenrir",
+   "valeur": 5447072
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 87,
+   "alliance": "SOS",
+   "nom": "Soul Reaper",
+   "valeur": 5409031
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 88,
+   "alliance": "DOM",
+   "nom": "Antosoli",
+   "valeur": 5344022
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 89,
+   "alliance": "DOM",
+   "nom": "PaiNatal",
+   "valeur": 5324080
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 90,
+   "alliance": "DOM",
+   "nom": "Akis",
+   "valeur": 5295429
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 91,
+   "alliance": "SOS",
+   "nom": "SaturatedSoul",
+   "valeur": 5188654
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 92,
+   "alliance": "cze",
+   "nom": "SusiqCZ",
+   "valeur": 5103353
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 93,
+   "alliance": "INK",
+   "nom": "Ajdar",
+   "valeur": 5029712
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 94,
+   "alliance": "UTW",
+   "nom": "Starrie",
+   "valeur": 4911064
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 95,
+   "alliance": "UTW",
+   "nom": "MORLADD",
+   "valeur": 4799992
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 96,
+   "alliance": "INK",
+   "nom": "Neo",
+   "valeur": 4774704
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 97,
+   "alliance": "AFR",
+   "nom": "Dark2303",
+   "valeur": 4774597
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 98,
+   "alliance": "RFG",
+   "nom": "GoldenEye",
+   "valeur": 4710832
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 99,
+   "alliance": "INK",
+   "nom": "Robidolac",
+   "valeur": 4699215
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "eliminations",
+   "rang": 100,
+   "alliance": "",
+   "nom": "CL-20",
+   "valeur": 4596260
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 1,
+   "alliance": "UTW",
+   "nom": "Ultimo",
+   "valeur": 33
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 2,
+   "alliance": "DOM",
+   "nom": "intranoo",
+   "valeur": 33
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 3,
+   "alliance": "UTW",
+   "nom": "Kuwait94",
+   "valeur": 33
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 4,
+   "alliance": "",
+   "nom": "Jim beam",
+   "valeur": 32
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 5,
+   "alliance": "DOM",
+   "nom": "Şéβ",
+   "valeur": 32
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 6,
+   "alliance": "INK",
+   "nom": "mystery",
+   "valeur": 32
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 7,
+   "alliance": "INK",
+   "nom": "Pulpeorange",
+   "valeur": 32
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 8,
+   "alliance": "UTW",
+   "nom": "Starrie",
+   "valeur": 31
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 9,
+   "alliance": "INK",
+   "nom": "GOA",
+   "valeur": 31
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "phare",
+   "rang": 10,
+   "alliance": "UTW",
+   "nom": "NaD",
+   "valeur": 31
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 1,
+   "alliance": "UTW",
+   "nom": "Ultimo",
+   "valeur": 430
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 2,
+   "alliance": "DOM",
+   "nom": "intranoo",
+   "valeur": 404
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 3,
+   "alliance": "DOM",
+   "nom": "Şéβ",
+   "valeur": 402
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 4,
+   "alliance": "INK",
+   "nom": "UNOZERO",
+   "valeur": 402
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 5,
+   "alliance": "Pos",
+   "nom": "Blu Bear™",
+   "valeur": 400
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 6,
+   "alliance": "INK",
+   "nom": "JohnGotti",
+   "valeur": 400
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 7,
+   "alliance": "INK",
+   "nom": "Pulpeorange",
+   "valeur": 399
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 8,
+   "alliance": "",
+   "nom": "Iquit",
+   "valeur": 394
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 9,
+   "alliance": "UTW",
+   "nom": "Jommander",
+   "valeur": 393
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "etape",
+   "rang": 10,
+   "alliance": "INK",
+   "nom": "GOA",
+   "valeur": 392
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 1,
+   "alliance": "UTW",
+   "nom": "Ultimo",
+   "valeur": 21932046
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 2,
+   "alliance": "INK",
+   "nom": "UNOZERO",
+   "valeur": 17861576
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 3,
+   "alliance": "DOM",
+   "nom": "Şéβ",
+   "valeur": 17684667
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 4,
+   "alliance": "UTW",
+   "nom": "NaD",
+   "valeur": 17576932
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 5,
+   "alliance": "INK",
+   "nom": "BoojayMaximus",
+   "valeur": 17020421
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 6,
+   "alliance": "",
+   "nom": "Jim beam",
+   "valeur": 16862622
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 7,
+   "alliance": "INK",
+   "nom": "GOA",
+   "valeur": 16598974
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 8,
+   "alliance": "Pos",
+   "nom": "Blu Bear™",
+   "valeur": 16588100
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 9,
+   "alliance": "DOM",
+   "nom": "Shad",
+   "valeur": 16400333
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 10,
+   "alliance": "DOM",
+   "nom": "intranoo",
+   "valeur": 16393500
+  },
+  {
+   "date": "2026-12-17",
+   "classement": "heros",
+   "rang": 18,
+   "alliance": "INK",
+   "nom": "Pulpeorange",
+   "valeur": 14913010
   }
  ]
 }
