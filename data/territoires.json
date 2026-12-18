@@ -14789,6 +14789,876 @@
    "x": 2250,
    "y": 2153,
    "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T01",
+   "alliance": "MooN",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 72,
+   "y": 483,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T02",
+   "alliance": "MooN",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 335,
+   "y": 470,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T03",
+   "alliance": "MooN",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 519,
+   "y": 662,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T04",
+   "alliance": "WAR",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 145,
+   "y": 697,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T05",
+   "alliance": "RFG",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 285,
+   "y": 847,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T06",
+   "alliance": "RFG",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 420,
+   "y": 1030,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T07",
+   "alliance": "RFG",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 48,
+   "y": 1065,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T08",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 248,
+   "y": 1205,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T09",
+   "alliance": "DOM",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 580,
+   "y": 1200,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T10",
+   "alliance": "AFR",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 694,
+   "y": 462,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T11",
+   "alliance": "AFR",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 1042,
+   "y": 495,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T12",
+   "alliance": "AFR",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 795,
+   "y": 675,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T13",
+   "alliance": "AFR",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 1110,
+   "y": 778,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T14",
+   "alliance": "AFR",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 656,
+   "y": 863,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T15",
+   "alliance": "DOM",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 1062,
+   "y": 962,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T16",
+   "alliance": "DOM",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 782,
+   "y": 1030,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T17",
+   "alliance": "INK",
+   "type": "Armurerie",
+   "niveau": 5,
+   "x": 1055,
+   "y": 1155,
+   "statut": "Notre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T18",
+   "alliance": "AFR",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1311,
+   "y": 463,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T19",
+   "alliance": "AFR",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 1594,
+   "y": 588,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T20",
+   "alliance": "AFR",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1306,
+   "y": 702,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T21",
+   "alliance": "SOS",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 1614,
+   "y": 825,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T22",
+   "alliance": "DOM",
+   "type": "Station de comms",
+   "niveau": 4,
+   "x": 1324,
+   "y": 975,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T23",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1726,
+   "y": 477,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T24",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1973,
+   "y": 432,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T25",
+   "alliance": "SOS",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 2069,
+   "y": 572,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T26",
+   "alliance": "SOS",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 1951,
+   "y": 785,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T27",
+   "alliance": "UTW",
+   "type": "Armurerie",
+   "niveau": 5,
+   "x": 1753,
+   "y": 1005,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T28",
+   "alliance": "DOM",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 2028,
+   "y": 1022,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T29",
+   "alliance": "SOS",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2355,
+   "y": 432,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T30",
+   "alliance": "SOS",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2513,
+   "y": 512,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T31",
+   "alliance": "SOS",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 2291,
+   "y": 652,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T32",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2500,
+   "y": 752,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T33",
+   "alliance": "SOS",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2223,
+   "y": 885,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T34",
+   "alliance": "cze",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2551,
+   "y": 1038,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T35",
+   "alliance": "SOS",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 2308,
+   "y": 1082,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T36",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 82,
+   "y": 1320,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T37",
+   "alliance": "DOM",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 373,
+   "y": 1332,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T38",
+   "alliance": "INK",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 550,
+   "y": 1470,
+   "statut": "Notre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T39",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 45,
+   "y": 1558,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T40",
+   "alliance": "BRR",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 297,
+   "y": 1553,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T41",
+   "alliance": "Libre",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 290,
+   "y": 1713,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T42",
+   "alliance": "Libre",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 640,
+   "y": 1690,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T43",
+   "alliance": "INK",
+   "type": "Station de comms",
+   "niveau": 4,
+   "x": 769,
+   "y": 1282,
+   "statut": "Notre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T44",
+   "alliance": "INK",
+   "type": "Base de missiles",
+   "niveau": 6,
+   "x": 1107,
+   "y": 1318,
+   "statut": "Notre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T45",
+   "alliance": "INK",
+   "type": "Station de comms",
+   "niveau": 4,
+   "x": 799,
+   "y": 1462,
+   "statut": "Notre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T46",
+   "alliance": "INK",
+   "type": "Armurerie",
+   "niveau": 5,
+   "x": 1057,
+   "y": 1612,
+   "statut": "Notre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T47",
+   "alliance": "DOM",
+   "type": "Base aérienne",
+   "niveau": 6,
+   "x": 1541,
+   "y": 1155,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T48",
+   "alliance": "UTW",
+   "type": "Arche Suprême",
+   "niveau": 7,
+   "x": 1344,
+   "y": 1292,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T49",
+   "alliance": "UTW",
+   "type": "Base Navale",
+   "niveau": 6,
+   "x": 1496,
+   "y": 1485,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T50",
+   "alliance": "INK",
+   "type": "Station de comms",
+   "niveau": 4,
+   "x": 1264,
+   "y": 1715,
+   "statut": "Notre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T51",
+   "alliance": "UTW",
+   "type": "Station de comms",
+   "niveau": 4,
+   "x": 1536,
+   "y": 1723,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T52",
+   "alliance": "UTW",
+   "type": "Station de comms",
+   "niveau": 4,
+   "x": 1889,
+   "y": 1167,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T53",
+   "alliance": "UTW",
+   "type": "Armurerie",
+   "niveau": 5,
+   "x": 1839,
+   "y": 1383,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T54",
+   "alliance": "UTW",
+   "type": "Station de comms",
+   "niveau": 4,
+   "x": 1849,
+   "y": 1555,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T55",
+   "alliance": "Pos",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 1948,
+   "y": 1700,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T56",
+   "alliance": "UTW",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 2208,
+   "y": 1197,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T57",
+   "alliance": "cze",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2506,
+   "y": 1237,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T58",
+   "alliance": "Pos",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 2241,
+   "y": 1355,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T59",
+   "alliance": "Pos",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 2193,
+   "y": 1530,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T60",
+   "alliance": "cze",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2493,
+   "y": 1493,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T61",
+   "alliance": "Pos",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 2265,
+   "y": 1715,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T62",
+   "alliance": "cze",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2531,
+   "y": 1775,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T63",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 77,
+   "y": 1890,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T64",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 330,
+   "y": 1870,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T65",
+   "alliance": "Libre",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 347,
+   "y": 2062,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T66",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 147,
+   "y": 2203,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T67",
+   "alliance": "INK",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 824,
+   "y": 1793,
+   "statut": "Notre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T68",
+   "alliance": "UTW",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 1065,
+   "y": 1807,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T69",
+   "alliance": "Libre",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 630,
+   "y": 1897,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T70",
+   "alliance": "Libre",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 999,
+   "y": 2017,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T71",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 627,
+   "y": 2100,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T72",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 522,
+   "y": 2233,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T73",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 907,
+   "y": 2200,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T74",
+   "alliance": "Pos",
+   "type": "Usine chimique",
+   "niveau": 3,
+   "x": 1375,
+   "y": 1797,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T75",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1245,
+   "y": 1927,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T76",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1602,
+   "y": 1980,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T77",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1188,
+   "y": 2127,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T78",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1540,
+   "y": 2122,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T79",
+   "alliance": "Pos",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 1689,
+   "y": 1779,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T80",
+   "alliance": "Pos",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1961,
+   "y": 1779,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T81",
+   "alliance": "Pos",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 1941,
+   "y": 1943,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T82",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 1901,
+   "y": 2146,
+   "statut": "Libre"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T83",
+   "alliance": "cze",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2223,
+   "y": 1806,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T84",
+   "alliance": "cze",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2455,
+   "y": 1886,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T85",
+   "alliance": "cze",
+   "type": "Port logistique",
+   "niveau": 2,
+   "x": 2206,
+   "y": 2011,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T86",
+   "alliance": "cze",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2521,
+   "y": 2086,
+   "statut": "Autre alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "territoire": "T87",
+   "alliance": "Libre",
+   "type": "Village de Pêcheurs",
+   "niveau": 1,
+   "x": 2250,
+   "y": 2153,
+   "statut": "Libre"
   }
  ]
 }

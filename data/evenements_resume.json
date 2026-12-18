@@ -344,6 +344,36 @@
    "score_alliance": null,
    "score_adverse": null,
    "palier": null
+  },
+  {
+   "evenement": "LEV-2026-12-18",
+   "type": "Piège Léviathan",
+   "date": "2026-12-18",
+   "titre": "Piège Léviathan du 18/12",
+   "total": 1557288871,
+   "unite": "Dégâts infligés",
+   "participants": 84,
+   "inscrits": null,
+   "resultat": null,
+   "adversaire": null,
+   "score_alliance": null,
+   "score_adverse": null,
+   "palier": null
+  },
+  {
+   "evenement": "OAS-2026-12-18",
+   "type": "Guerre d'Oasis",
+   "date": "2026-12-18",
+   "titre": "Guerre d'Oasis du 18/12 (Légion 1)",
+   "total": 6403729,
+   "unite": "Points d'Oasis",
+   "participants": 20,
+   "inscrits": 36,
+   "resultat": "Défaite",
+   "adversaire": "The Force (#15)",
+   "score_alliance": 213079,
+   "score_adverse": 342386,
+   "palier": "Diamant I"
   }
  ]
 }
