@@ -374,6 +374,21 @@
    "score_alliance": 213079,
    "score_adverse": 342386,
    "palier": "Diamant I"
+  },
+  {
+   "evenement": "LEV-2026-12-20",
+   "type": "Piège Léviathan",
+   "date": "2026-12-20",
+   "titre": "Piège Léviathan du 20/12",
+   "total": 1281467262,
+   "unite": "Dégâts infligés",
+   "participants": 84,
+   "inscrits": null,
+   "resultat": null,
+   "adversaire": null,
+   "score_alliance": null,
+   "score_adverse": null,
+   "palier": null
   }
  ]
 }
