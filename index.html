@@ -565,6 +565,33 @@ window.dash = (() => {
   .rfg .fiche.export-en-cours .card { background: #13252e; border: 1px solid rgba(224, 176, 79, .35); }
   .rfg .fiche.export-en-cours .fiche-nom { color: #f1dcaa; }
   .rfg .fiche.export-en-cours .kpi-v { font-size: 2rem !important; white-space: nowrap; }
+  /* Plan de bataille Oasis */
+  .op-outils { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; align-items: center; }
+  .op-msg { color: #6fd8a0; font-weight: 700; }
+  .op-carte { position: relative; width: 100%; aspect-ratio: 1080 / 800; container-type: inline-size; overflow: hidden; border: 1px solid rgba(224,176,79,.35); border-radius: 14px; background: linear-gradient(90deg, #0d3640, #07151c 50%, #2a0d13); color: #efe6d2; }
+  .op-carte svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  .op-camp { position: absolute; top: 34%; height: 33%; width: 8.5%; box-sizing: border-box; text-align: center; font-weight: 800; font-size: 1.7cqw; padding-top: 1cqw; }
+  .op-camp.n { left: 0; border: 2px solid #3fc1c9; border-left: 0; color: #6fd8d8; background: #0f3f49; } .op-camp.e { right: 0; border: 2px solid #e8585c; border-right: 0; color: #ff8b8e; background: #3d1319; }
+  .op-b { position: absolute; width: 18cqw; margin-left: -9cqw; text-align: center; line-height: 1.15; }
+  .op-rond { margin: 0 auto; border-radius: 50%; background: #0b2029; border-style: solid; border-width: .42cqw; box-sizing: border-box; text-align: center; }
+  .op-n { font-weight: 700; font-size: 1.65cqw; margin-top: .4cqw; text-shadow: 0 0 4px #000, 0 0 4px #000; } .op-p { font-weight: 800; font-size: 1.55cqw; color: #e0b04f; text-shadow: 0 0 4px #000, 0 0 4px #000; }
+  .op-bad { position: absolute; top: -1.2cqw; left: 60%; white-space: nowrap; } .op-bad i { display: inline-block; font-style: normal; font-weight: 800; font-size: 1.75cqw; line-height: 2.7cqw; width: 2.7cqw; border-radius: 50%; color: #0a141b; text-align: center; margin-right: .2cqw; }
+  .op-def { overflow-x: auto; } .op-def .op-carte { min-width: 700px; box-sizing: border-box; }
+  .op-leg { font-size: .9rem; color: #a7b4b1; margin: 8px 0; }
+  .op-bilan { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 10px; margin: 12px 0; } .op-bilan div { border: 1px solid rgba(224,176,79,.3); border-radius: 12px; padding: 10px 14px; background: rgba(0,0,0,.25); } .op-bilan b { display: block; font-size: 1.35rem; color: #e0b04f; }
+  .op-al { color: #e8a94a; margin: 6px 0; }
+  .op-gs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 12px; margin-top: 12px; }
+  .op-g { border: 1px solid rgba(224,176,79,.3); border-left: 7px solid; border-radius: 12px; padding: 12px 14px; background: rgba(9,17,23,.8); min-width: 0; }
+  .op-t { display: flex; gap: 8px; align-items: center; margin-bottom: 6px; } .op-t i { font-style: normal; font-weight: 800; color: #0a141b; border-radius: 50%; width: 1.9rem; line-height: 1.9rem; text-align: center; flex: none; }
+  .rfg .op-t input { flex: 1; min-width: 0; font: inherit; font-weight: 700; color: #efe6d2; background: transparent; border: 0; border-bottom: 1px dashed rgba(224,176,79,.4); padding: 6px 2px; }
+  .op-l { font-size: .82rem; font-weight: 700; color: #a7b4b1; margin: 9px 0 4px; }
+  .op-ch { display: flex; flex-wrap: wrap; gap: 6px; } .op-ch button, .op-t button { font: inherit; font-size: .9rem; min-height: 34px; color: #efe6d2; background: #17303a; border: 1px solid rgba(111,216,216,.35); border-radius: 18px; padding: 3px 11px; cursor: pointer; overflow-wrap: anywhere; } .op-ch button:hover, .op-t button:hover { border-color: #e8585c; }
+  .rfg .op-g select { width: 100%; margin-top: 6px; min-height: 38px; font-size: .9rem; }
+  .op-r { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 4px 12px; margin-top: 8px; } .op-r label { display: flex; gap: 7px; align-items: center; min-height: 32px; min-width: 0; }
+  /* Images exportées */
+  .op-x { width: 1080px; box-sizing: border-box; padding: 34px; background: linear-gradient(150deg, #10313b, #050b10 45%, #24090e); color: #efe6d2; font: 500 23px "Barlow", system-ui, sans-serif; }
+  .op-x h3 { font: 400 66px/1.1 "Pirata One", Georgia, serif; color: #e0b04f; margin: 0 0 18px; } .op-x .s { color: #6fd8d8; font-weight: 700; } .op-x .op-carte { width: 1012px; height: 750px; aspect-ratio: auto; }
+  .op-xg { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; } .op-xc { border: 1px solid #6d5a31; border-left: 9px solid; border-radius: 12px; background: #0c1a22; padding: 12px 18px; } .op-xc h4 { margin: 0 0 6px; font-size: 26px; } .op-xc p { margin: 4px 0; line-height: 1.3; overflow-wrap: anywhere; } .op-x .pied2 { margin-top: 18px; font-size: 19px; color: #a7b4b1; }
 </style>
 
 <div class="rfg">
@@ -584,7 +611,7 @@ window.dash = (() => {
       </div>
     </div>
   </header>
-  <nav class="menu" aria-label="Sections"><a href="#progres" class="nouveau"><span class="t-fr">Mes progrès</span><span class="t-en">My progress</span><span class="t-de">Mein Fortschritt</span></a><a href="#membres"><span class="t-fr">Membres</span><span class="t-en">Members</span><span class="t-de">Mitglieder</span></a><a href="#leviathan" class="nouveau"><span class="t-fr">Léviathan</span><span class="t-en">Leviathan</span><span class="t-de">Leviathan</span></a><a href="#officiers" class="nouveau"><span class="t-fr">Officiers</span><span class="t-en">Officers</span><span class="t-de">Offiziere</span></a><a href="#records" class="nouveau"><span class="t-fr">Records</span><span class="t-en">Records</span><span class="t-de">Rekorde</span></a><a href="#serveur" class="nouveau"><span class="t-fr">Serveur</span><span class="t-en">Server</span><span class="t-de">Server</span></a><a href="#territoires"><span class="t-fr">Carte</span><span class="t-en">Map</span><span class="t-de">Karte</span></a><a href="#classement"><span class="t-fr">Top 4</span><span class="t-en">Top 4</span><span class="t-de">Top 4</span></a><a href="#evenements"><span class="t-fr">Événements</span><span class="t-en">Events</span><span class="t-de">Events</span></a><a href="#gazette" class="nouveau"><span class="t-fr">Gazette</span><span class="t-en">Gazette</span><span class="t-de">Zeitung</span></a></nav>
+  <nav class="menu" aria-label="Sections"><a href="#progres" class="nouveau"><span class="t-fr">Mes progrès</span><span class="t-en">My progress</span><span class="t-de">Mein Fortschritt</span></a><a href="#membres"><span class="t-fr">Membres</span><span class="t-en">Members</span><span class="t-de">Mitglieder</span></a><a href="#leviathan" class="nouveau"><span class="t-fr">Léviathan</span><span class="t-en">Leviathan</span><span class="t-de">Leviathan</span></a><a href="#officiers" class="nouveau"><span class="t-fr">Officiers</span><span class="t-en">Officers</span><span class="t-de">Offiziere</span></a><a href="#records" class="nouveau"><span class="t-fr">Records</span><span class="t-en">Records</span><span class="t-de">Rekorde</span></a><a href="#serveur" class="nouveau"><span class="t-fr">Serveur</span><span class="t-en">Server</span><span class="t-de">Server</span></a><a href="#territoires"><span class="t-fr">Carte</span><span class="t-en">Map</span><span class="t-de">Karte</span></a><a href="#classement"><span class="t-fr">Top 4</span><span class="t-en">Top 4</span><span class="t-de">Top 4</span></a><a href="#evenements"><span class="t-fr">Événements</span><span class="t-en">Events</span><span class="t-de">Events</span></a><a href="#plan" class="nouveau"><span class="t-fr">Plan Oasis</span><span class="t-en">Oasis plan</span><span class="t-de">Oasen-Plan</span></a><a href="#gazette" class="nouveau"><span class="t-fr">Gazette</span><span class="t-en">Gazette</span><span class="t-de">Zeitung</span></a></nav>
 
   <p class="t-fr lead">Relevé du <b data-draw="dernier-date" data-source="dernier" data-field="date" data-row="0">—</b> : <b data-draw="kpi" data-source="dernier" data-field="membres" data-row="0" data-fmt="int">—</b> membres à bord, dont <b data-draw="kpi" data-source="dernier" data-field="inactifs_7j" data-row="0" data-fmt="int">—</b> absents depuis plus de 7 jours, à relancer ou à remplacer en priorité.</p><p class="t-en lead">Survey of <b data-draw="dernier-date" data-source="dernier" data-field="date" data-row="0">—</b>: <b data-draw="kpi" data-source="dernier" data-field="membres" data-row="0" data-fmt="int">—</b> members aboard, including <b data-draw="kpi" data-source="dernier" data-field="inactifs_7j" data-row="0" data-fmt="int">—</b> absent for more than 7 days, to nudge or replace first.</p><p class="t-de lead">Erfassung vom <b data-draw="dernier-date" data-source="dernier" data-field="date" data-row="0">—</b>: <b data-draw="kpi" data-source="dernier" data-field="membres" data-row="0" data-fmt="int">—</b> Mitglieder an Bord, davon <b data-draw="kpi" data-source="dernier" data-field="inactifs_7j" data-row="0" data-fmt="int">—</b> seit über 7 Tagen abwesend – zuerst ansprechen oder ersetzen.</p>
 
@@ -803,6 +830,11 @@ window.dash = (() => {
     <div class="ev-vue" data-draw="ev-vue" data-source="ev_resume evenements membres"></div>
   </section>
 
+  <section class="card">
+    <h2 class="ancre" id="plan"><span class="t-fr">Plan de bataille : Guerre d'Oasis</span><span class="t-en">Battle plan: Oasis War</span><span class="t-de">Schlachtplan: Oasenkrieg</span></h2>
+    <p class="note"><span class="t-fr">Composez les groupes et choisissez leurs objectifs : la carte et les consignes se mettent à jour aussitôt. Vos changements restent dans ce navigateur ; pour les partager, exportez les images ou copiez le lien du plan.</span><span class="t-en">Build the groups and pick their objectives: the map and the orders update at once. Your changes stay in this browser; to share them, export the images or copy the plan link.</span><span class="t-de">Stelle die Gruppen zusammen und wähle ihre Ziele: Karte und Befehle werden sofort aktualisiert. Deine Änderungen bleiben in diesem Browser; zum Teilen exportiere die Bilder oder kopiere den Link zum Plan.</span></p>
+    <div data-draw="oasisplan" data-source="membres evenements"></div>
+  </section>
   <section class="card">
     <h2 class="ancre" id="oasis"><span class="t-fr">Guerre d'Oasis : inscrits et participants</span><span class="t-en">Oasis War: registered vs. participants</span><span class="t-de">Oasenkrieg: Angemeldete und Teilnehmer</span></h2>
     <p class="note"><span class="t-fr">Comparaison entre la liste des inscrits (courrier « Inscriptions clôturées ») et les membres ayant marqué des points d'Oasis pendant la bataille.</span><span class="t-en">Comparison between the registration list (“Registration closed” mail) and the members who scored Oasis points during the battle.</span><span class="t-de">Vergleich der Anmeldeliste (Post „Anmeldung geschlossen“) mit den Mitgliedern, die in der Schlacht Oasenpunkte erzielt haben.</span></p>
@@ -2291,6 +2323,198 @@ document.querySelectorAll('.gazette-export').forEach((b) => b.addEventListener('
   } catch (e) { console.error(e); alert(rfg.t("L'export en image n'a pas pu se faire. Réessaie, ou fais une capture d'écran de la fiche.")); }
   finally { hote.remove(); b.disabled = false; b.innerHTML = libelle; }
 }));
+</script>
+<script>
+/* ===== Plan de bataille : Guerre d'Oasis ===== */
+(() => {
+  // x, y en % de la carte ; r en % de la largeur ; pts = points d'alliance par minute (règles du jeu)
+  const BAT = {
+    tp: {x: 39, y: 11, r: 3, i: '🌀', pts: 460, n: ['Téléportation', 'Teleport Centre', 'Teleportzentrum']},
+    pn: {x: 65, y: 11, r: 3.4, i: '⛏️', pts: 1080, n: ['Petite île Nord', 'Small Island North', 'Kleine Insel Nord']},
+    a1: {x: 51.5, y: 24, r: 3, i: '📡', pts: 460, n: ['Avant-poste Nord', 'Outpost North', 'Vorposten Nord']},
+    go: {x: 28, y: 36, r: 4.5, i: '🏭', pts: 2200, n: ['Grande île Ouest', 'Large Island West', 'Große Insel West']},
+    ce: {x: 51.5, y: 48, r: 5.8, i: '🏰', pts: 3600, n: ['Île centrale', 'Central Island', 'Zentralinsel']},
+    pe: {x: 81, y: 37, r: 3.4, i: '⛏️', pts: 1080, n: ['Petite île Est', 'Small Island East', 'Kleine Insel Ost']},
+    po: {x: 22, y: 61, r: 3.4, i: '⛏️', pts: 1080, n: ['Petite île Ouest', 'Small Island West', 'Kleine Insel West']},
+    ge: {x: 75, y: 61, r: 4.5, i: '🏭', pts: 2200, n: ['Grande île Est', 'Large Island East', 'Große Insel Ost']},
+    a2: {x: 51.5, y: 73, r: 3, i: '📡', pts: 460, n: ['Avant-poste Sud', 'Outpost South', 'Vorposten Süd']},
+    ps: {x: 37, y: 86, r: 3.4, i: '⛏️', pts: 1080, n: ['Petite île Sud', 'Small Island South', 'Kleine Insel Süd']},
+    en: {x: 64, y: 86, r: 3, i: '⚡', pts: 460, n: ["Station d'énergie", 'Power Station', 'Kraftwerk']},
+  };
+  const PHASE2 = ['ce', 'a1', 'a2'], TOTAL = 14160, CLE = 'ink-oasis-plan-1', MAXG = 8;
+  const COUL = ['#6fd8a0', '#6fd8d8', '#e0b04f', '#c79bff', '#ff9d5c', '#9fc2ff', '#f29ac4', '#c8d96f'], ROUGE = '#ff7075';
+  const defaut = () => ({joueurs: [], reserve: {m: [], p1: [], p2: ['ce']}, groupes: [
+    {nom: '', m: [], p1: ['go'], p2: []}, {nom: '', m: [], p1: ['tp', 'pn'], p2: []}, {nom: '', m: [], p1: ['po'], p2: ['a1']},
+    {nom: '', m: [], p1: ['en', 'ps'], p2: ['a2']}, {nom: '', m: [], p1: ['ge'], p2: []}]});
+  const txt = (v) => String(v == null ? '' : v).slice(0, 40);
+  const propre = (o) => {
+    if (!o || !Array.isArray(o.groupes) || !o.reserve) return null;
+    const vus = new Set(), noms = (l) => (Array.isArray(l) ? l : []).slice(0, 100).map(txt).filter((n) => n && !vus.has(n) && vus.add(n));
+    const g = (x) => ({nom: txt(x.nom), m: noms(x.m), p1: (Array.isArray(x.p1) ? x.p1 : []).filter((b) => BAT[b] && !PHASE2.includes(b)), p2: (Array.isArray(x.p2) ? x.p2 : []).filter((b) => BAT[b])});
+    const r = {reserve: g(o.reserve), groupes: o.groupes.slice(0, MAXG).filter(Boolean).map(g)};
+    r.joueurs = [...new Set([...(Array.isArray(o.joueurs) ? o.joueurs : []).slice(0, 100).map(txt).filter(Boolean), ...vus])];
+    return r;
+  };
+  let etat = null, recu = false, msg = '', officiel = null, ouvert = false;
+  try { const h = /^#plan=(.+)$/.exec(location.hash); if (h) { etat = propre(JSON.parse(decodeURIComponent(escape(atob(h[1].replace(/-/g, '+').replace(/_/g, '/')))))); recu = !!etat; } } catch (e) { /* lien invalide */ }
+  if (!etat) { try { etat = propre(JSON.parse(localStorage.getItem(CLE))); } catch (e) { /* stockage indisponible */ } }
+  if (!etat) etat = defaut();
+  const redessine = () => dash.draw('oasisplan');
+  const change = (f) => { f(); recu = false; msg = ''; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (e) { /* ignore */ } redessine(); };
+  fetch('data/oasis_plan.json', {cache: 'no-cache'}).then((r) => r.ok ? r.json() : null).then((o) => { if (o && Array.isArray(o.joueurs) && o.joueurs.length) { officiel = o; redessine(); } }).catch(() => {});
+
+  const nomB = (b) => T(...BAT[b].n);
+  const tous = () => [...etat.groupes.map((g, i) => ({g, l: String(i + 1), c: COUL[i]})), {g: etat.reserve, l: 'R', c: ROUGE, res: true}];
+  const titre = (o) => o.res ? T('Renfort (gros joueurs)', 'Reinforcements (top players)', 'Verstärkung (Top-Spieler)') : (o.g.nom || T('Groupe ', 'Group ', 'Gruppe ') + o.l);
+  const membres = () => { const g = dash.data('membres'); return g.status === 'ok' ? g.data : []; };
+  const puis = () => new Map(membres().map((m) => [m.membre, m.puissance || 0]));
+  const retire = (n) => tous().forEach((o) => { o.g.m = o.g.m.filter((x) => x !== n); });
+  const derniers = () => {
+    const g = dash.data('evenements'); if (g.status !== 'ok') return [];
+    const l = g.data.filter((r) => /^OAS-\d{4}-\d\d-\d\d$/.test(r.evenement) && r.participe), d = l.reduce((m, r) => r.date > m ? r.date : m, ''), p = puis();
+    return l.filter((r) => r.date === d && p.has(r.membre)).map((r) => r.membre);
+  };
+  const repartir = () => {
+    const p = puis(), l = (etat.joueurs.length ? etat.joueurs : derniers()).slice().sort((a, b) => (p.get(b) || 0) - (p.get(a) || 0));
+    etat.joueurs = l.slice(); tous().forEach((o) => { o.g.m = []; });
+    const k = etat.groupes.length; if (!k) { etat.reserve.m = l; return; }
+    etat.reserve.m = l.splice(0, Math.min(4, l.length > 4 ? 4 : 0));
+    // en serpentin, pour des groupes de force proche ; le dernier groupe (le plus exposé) commence
+    l.forEach((n, i) => { const t = Math.floor(i / k), j = i % k; etat.groupes[t % 2 ? j : k - 1 - j].m.push(n); });
+  };
+
+  const NS = 'http://www.w3.org/2000/svg';
+  const carte = () => {
+    const c = rfgEl('div', 'op-carte'), W = 1080, H = 800, sv = document.createElementNS(NS, 'svg');
+    sv.setAttribute('viewBox', '0 0 1080 800'); sv.setAttribute('width', W); sv.setAttribute('height', H); sv.setAttribute('aria-hidden', 'true');
+    const f = (tag, at) => { const n = document.createElementNS(NS, tag); for (const k in at) n.setAttribute(k, at[k]); sv.append(n); };
+    const pt = (b) => ({x: BAT[b].x * 10.8, y: BAT[b].y * 8, r: BAT[b].r * 10.8});
+    tous().forEach((o, i) => {
+      let de = {x: 92, y: 330 + i * 26, r: 0};
+      [...o.g.p1.map((b) => [b, 0]), ...o.g.p2.map((b) => [b, 1])].forEach(([b, p2]) => {
+        const a = pt(b), dx = a.x - de.x, dy = a.y - de.y, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d;
+        const courbe = d > 500 ? 110 : d > 280 ? (o.res ? 60 : 22) : 0, x1 = de.x + ux * (de.r + 5), y1 = de.y + uy * (de.r + 5), cx = (de.x + a.x) / 2 - uy * courbe, cy = (de.y + a.y) / 2 + ux * courbe;
+        const e = Math.hypot(a.x - cx, a.y - cy) || 1, vx = (a.x - cx) / e, vy = (a.y - cy) / e, x2 = a.x - vx * (a.r + 7), y2 = a.y - vy * (a.r + 7), bx = x2 - vx * 15, by = y2 - vy * 15;
+        const at = {d: `M${x1} ${y1} Q${cx} ${cy} ${bx} ${by}`, fill: 'none', stroke: o.c, 'stroke-width': 5}; if (p2) at['stroke-dasharray'] = '13 9';
+        f('path', at); f('path', {d: `M${x2} ${y2}L${bx - vy * 9} ${by + vx * 9}L${bx + vy * 9} ${by - vx * 9}Z`, fill: o.c});
+        de = a;
+      });
+    });
+    c.append(sv, rfgEl('div', 'op-camp n', rfgTag()), rfgEl('div', 'op-camp e', T('ENNEMI', 'ENEMY', 'GEGNER')));
+    for (const b in BAT) {
+      const B = BAT[b], qui = tous().filter((o) => o.g.p1.includes(b) || o.g.p2.includes(b)), n = rfgEl('div', 'op-b'), r = rfgEl('div', 'op-rond', B.i), s = B.r * 2;
+      n.style.left = B.x + '%'; n.style.top = `calc(${B.y}% - ${B.r}cqw)`;
+      Object.assign(r.style, {width: s + 'cqw', height: s + 'cqw', lineHeight: (s - .9) + 'cqw', fontSize: B.r + 'cqw', borderColor: qui.length ? qui[0].c : '#77858a'});
+      const bd = rfgEl('div', 'op-bad'); qui.forEach((o) => { const t = rfgEl('i', '', o.l); t.style.background = o.c; bd.append(t); });
+      n.append(r, bd, rfgEl('div', 'op-n', nomB(b)), rfgEl('div', 'op-p', rfg.fmt(B.pts, 'int') + '/min')); c.append(n);
+    }
+    return c;
+  };
+  const legende = () => T('Trait plein : phase 1 · Pointillés : phase 2 · R : renfort · Chiffres dorés : points d\'alliance par minute', 'Solid line: phase 1 · Dashed: phase 2 · R: reinforcements · Gold figures: alliance points per minute', 'Durchgezogen: Phase 1 · Gestrichelt: Phase 2 · R: Verstärkung · Gold: Allianzpunkte pro Minute');
+  const couverts = () => new Set(tous().flatMap((o) => [...o.g.p1, ...o.g.p2]));
+  const somme = (s) => [...s].reduce((a, b) => a + BAT[b].pts, 0);
+
+  const exporter = async (quoi, b) => {
+    b.disabled = true; const hote = rfgEl('div'); hote.style.cssText = 'position:absolute;left:-5000px;top:0';
+    const x = rfgEl('div', 'op-x'), P = (p, k, v) => { const l = rfgEl('p'); l.append(rfgEl('b', '', k + ' '), document.createTextNode(v)); p.append(l); };
+    const bloc = (h, col) => { const k = rfgEl('div', 'op-xc'); k.style.borderLeftColor = col; const t = rfgEl('h4', '', h); t.style.color = col; k.append(t); return k; };
+    x.append(rfgEl('div', 's', T("GUERRE D'OASIS", 'OASIS WAR', 'OASENKRIEG') + ' · <' + rfgTag() + '> KrakenSkulls'), rfgEl('h3', '', quoi === 'plan' ? T('Plan de bataille', 'Battle plan', 'Schlachtplan') : T('Consignes', 'Orders', 'Befehle')));
+    const gr = rfgEl('div', 'op-xg');
+    if (quoi === 'plan') {
+      x.append(carte(), rfgEl('div', 'pied2', legende()));
+      tous().forEach((o) => { const k = bloc(o.l + ' · ' + titre(o), o.c); k.append(rfgEl('p', '', o.g.m.join(', ') || T('Joueurs à définir', 'Players to be set', 'Spieler noch offen'))); gr.append(k); });
+      x.append(gr);
+    } else {
+      const r = bloc(T('Règle n°1 : tenir, pas chasser', 'Rule 1: hold, do not hunt', 'Regel 1: halten, nicht jagen'), '#f1dcaa');
+      r.append(rfgEl('p', '', T("Vaincre des troupes ne rapporte aucun point à l'alliance. On gagne en tenant les bâtiments et en récoltant les ressources.", 'Defeating troops gives the alliance no points. We win by holding buildings and gathering resources.', 'Besiegte Truppen bringen der Allianz keine Punkte. Wir gewinnen, indem wir Gebäude halten und Ressourcen sammeln.'))); x.append(r);
+      tous().forEach((o) => {
+        const k = bloc(o.l + ' · ' + titre(o), o.c), li = (l) => l.map(nomB).join(' → ');
+        k.append(rfgEl('p', '', o.g.m.join(', ') || T('Joueurs à définir', 'Players to be set', 'Spieler noch offen')));
+        P(k, 'Phase 1 :', li(o.g.p1) || (o.res ? T('aider les groupes en difficulté', 'help groups in trouble', 'bedrängten Gruppen helfen') : '—'));
+        P(k, 'Phase 2 :', (li(o.g.p2) ? li(o.g.p2) + ' ; ' : '') + (o.res ? T('puis aider où il faut', 'then help where needed', 'dann helfen, wo nötig') : T('tenir ses bâtiments', 'hold your buildings', 'eigene Gebäude halten')));
+        gr.append(k);
+      });
+      x.append(gr);
+      const a = bloc(T("Avant d'entrer", 'Before entering', 'Vor dem Betreten'), '#e8a94a'); a.style.marginTop = '12px';
+      a.append(rfgEl('p', '', T("Aucune troupe en marche ni en reconnaissance, hôpital vide, pas de feu, pas de renfort allié dans l'Abri. Quitter la bataille = 10 minutes d'attente.", 'No troops marching or scouting, empty hospital, no fire, no allied reinforcements in your Shelter. Leaving the battle = 10 minutes wait.', 'Keine Truppen auf Marsch oder Aufklärung, Lazarett leer, kein Feuer, keine verbündete Verstärkung im Unterschlupf. Schlacht verlassen = 10 Minuten Wartezeit.'))); x.append(a);
+    }
+    hote.append(x); document.body.append(hote);
+    try {
+      const h2c = await rfgChargerH2C(); if (document.fonts) await document.fonts.ready;
+      const cv = await h2c(x, {backgroundColor: '#050b10', scale: 1.5, width: 1080, windowWidth: 1200, logging: false}), bl = await new Promise((ok) => cv.toBlob(ok, 'image/png'));
+      const a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = `INK-oasis-${quoi}-${rfg.lang()}.png`; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    } catch (e) { console.error(e); alert(T("L'export en image n'a pas pu se faire. Réessayez.", 'The image export failed. Please try again.', 'Der Bildexport ist fehlgeschlagen. Bitte erneut versuchen.')); }
+    finally { hote.remove(); b.disabled = false; }
+  };
+
+  const bouton = (cl, t, f) => { const b = rfgEl('button', cl, t); b.type = 'button'; b.addEventListener('click', () => f(b)); return b; };
+  const choix = (label, groupes, f) => {
+    const s = rfgEl('select'); s.setAttribute('aria-label', label); const o0 = rfgEl('option', '', '+ ' + label); o0.value = ''; s.append(o0);
+    groupes.forEach(([t, l]) => { if (!l.length) return; const g = document.createElement('optgroup'); g.label = t; l.forEach(([v, n]) => { const o = rfgEl('option', '', n); o.value = v; g.append(o); }); s.append(g); });
+    s.addEventListener('change', () => { if (s.value) f(s.value); }); return s;
+  };
+  dash.draw('oasisplan', (el) => {
+    el.textContent = '';
+    const p = puis(), pm = (n) => p.has(n) ? n + ' · ' + rfg.fmt(p.get(n), 'm') : n, place = new Set(tous().flatMap((o) => o.g.m)), libres = etat.joueurs.filter((n) => !place.has(n));
+    const ou = rfgEl('div', 'op-outils');
+    ou.append(bouton('btn3d', '⚔️ ' + T('Répartir automatiquement', 'Assign automatically', 'Automatisch verteilen'), () => { if (!tous().some((o) => o.g.m.length) || confirm(T('Remplacer la répartition actuelle des joueurs ?', 'Replace the current player assignment?', 'Aktuelle Verteilung der Spieler ersetzen?'))) change(repartir); }));
+    if (officiel) ou.append(bouton('btn3d', '📋 ' + T('Charger les inscrits', 'Load registered players', 'Angemeldete laden') + ' (' + officiel.joueurs.length + ')', () => change(() => { etat.joueurs = officiel.joueurs.map(txt); repartir(); })));
+    ou.append(bouton('btn3d sec', '🖼️ ' + T('Image du plan', 'Plan image', 'Plan als Bild'), (b) => exporter('plan', b)), bouton('btn3d sec', '🖼️ ' + T('Image des consignes', 'Orders image', 'Befehle als Bild'), (b) => exporter('consignes', b)),
+      bouton('btn3d sec', '🔗 ' + T('Copier le lien du plan', 'Copy plan link', 'Link zum Plan kopieren'), async () => {
+        const u = location.origin + location.pathname + location.search + '#plan=' + btoa(unescape(encodeURIComponent(JSON.stringify(etat)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+        try { await navigator.clipboard.writeText(u); msg = T('Lien copié', 'Link copied', 'Link kopiert'); redessine(); } catch (e) { prompt(T('Copiez ce lien :', 'Copy this link:', 'Diesen Link kopieren:'), u); }
+      }),
+      bouton('btn3d sec', '↺ ' + T('Réinitialiser', 'Reset', 'Zurücksetzen'), () => { if (confirm(T('Effacer vos groupes et revenir au plan de base ?', 'Clear your groups and return to the base plan?', 'Gruppen löschen und zum Grundplan zurückkehren?'))) change(() => { etat = defaut(); }); }));
+    const st = rfgEl('span', 'op-msg', msg || (recu ? T('Plan reçu par lien. Il sera enregistré ici si vous le modifiez.', 'Plan received by link. It is saved here if you edit it.', 'Plan per Link erhalten. Er wird hier gespeichert, wenn du ihn änderst.') : '')); st.setAttribute('role', 'status'); ou.append(st);
+    const def = rfgEl('div', 'op-def'); def.tabIndex = 0; def.setAttribute('role', 'region'); def.setAttribute('aria-label', T('Carte du plan', 'Plan map', 'Plankarte')); def.append(carte()); el.append(ou, def, rfgEl('p', 'op-leg', legende()));
+
+    const cv = couverts(), tot = somme(cv), sans = tot - (cv.has('ce') ? BAT.ce.pts : 0), pc = (v) => Math.round(100 * v / TOTAL) + ' %';
+    const bi = rfgEl('div', 'op-bilan'), K = (v, t) => { const d = rfgEl('div'); d.append(rfgEl('b', '', v), document.createTextNode(t)); bi.append(d); };
+    K(pc(tot), T('des points par minute si tous les objectifs sont tenus', 'of points per minute if every objective is held', 'der Punkte pro Minute, wenn alle Ziele gehalten werden'));
+    K(pc(sans), T("sans l'île centrale", 'without the Central Island', 'ohne die Zentralinsel'));
+    K(pc(BAT.ce.pts), T("avec l'île centrale seule : pas assez pour gagner", 'with the Central Island alone: not enough to win', 'nur mit der Zentralinsel: reicht nicht zum Sieg'));
+    el.append(bi);
+    const vides = Object.keys(BAT).filter((b) => !cv.has(b));
+    if (vides.length) el.append(rfgEl('p', 'op-al', T('Sans groupe : ', 'No group: ', 'Ohne Gruppe: ') + vides.map(nomB).join(', ')));
+    if (libres.length) el.append(rfgEl('p', 'op-al', T('Joueurs à placer : ', 'Players to assign: ', 'Noch zuzuteilen: ') + libres.join(', ')));
+
+    const gs = rfgEl('div', 'op-gs');
+    tous().forEach((o, i) => {
+      const k = rfgEl('div', 'op-g'); k.style.borderLeftColor = o.c;
+      const t = rfgEl('div', 'op-t'), pa = rfgEl('i', '', o.l); pa.style.background = o.c; t.append(pa);
+      if (o.res) t.append(rfgEl('b', '', titre(o)));
+      else {
+        const inp = rfgEl('input'); inp.value = o.g.nom; inp.maxLength = 40; inp.placeholder = T('Groupe ', 'Group ', 'Gruppe ') + o.l; inp.setAttribute('aria-label', T('Nom du groupe ', 'Name of group ', 'Name der Gruppe ') + o.l);
+        inp.addEventListener('change', () => change(() => { o.g.nom = inp.value.trim(); }));
+        const s = bouton('', '✕', () => change(() => { etat.groupes.splice(i, 1); })); s.setAttribute('aria-label', T('Supprimer le groupe ', 'Delete group ', 'Gruppe löschen: ') + o.l); t.append(inp, s);
+      }
+      k.append(t);
+      const lot = (l, ens, nom, oter) => { k.append(rfgEl('div', 'op-l', l)); const c = rfgEl('div', 'op-ch'); ens.forEach((v) => { const b = bouton('', nom(v) + ' ✕', () => change(() => oter(v))); b.setAttribute('aria-label', T('Retirer ', 'Remove ', 'Entfernen: ') + nom(v)); c.append(b); }); k.append(c); };
+      const pg = o.g.m.reduce((a, n) => a + (p.get(n) || 0), 0);
+      lot(T('Joueurs', 'Players', 'Spieler') + ' (' + o.g.m.length + ')' + (pg ? ' · ' + rfg.fmt(pg, 'm') : ''), o.g.m, pm, (v) => { o.g.m = o.g.m.filter((x) => x !== v); });
+      const opt = (l) => l.filter((n) => !o.g.m.includes(n)).sort((a, b) => (p.get(b) || 0) - (p.get(a) || 0)).map((n) => [n, pm(n)]);
+      k.append(choix(T('Ajouter un joueur', 'Add a player', 'Spieler hinzufügen'), [[T('À placer', 'To assign', 'Noch offen'), opt(libres)], [T('Déjà dans un groupe', 'Already in a group', 'Schon in einer Gruppe'), opt([...place])], [T("Autres membres de l'alliance", 'Other alliance members', 'Andere Mitglieder'), opt([...p.keys()].filter((n) => !place.has(n) && !etat.joueurs.includes(n)))]],
+        (v) => change(() => { retire(v); o.g.m.push(v); if (!etat.joueurs.includes(v)) etat.joueurs.push(v); })));
+      [['p1', 'Phase 1'], ['p2', 'Phase 2']].forEach(([c, l]) => {
+        lot(l, o.g[c], nomB, (v) => { o.g[c] = o.g[c].filter((x) => x !== v); });
+        k.append(choix(T('Ajouter un objectif', 'Add an objective', 'Ziel hinzufügen'), [[l, Object.keys(BAT).filter((b) => (c === 'p2' || !PHASE2.includes(b)) && !o.g.p1.includes(b) && !o.g.p2.includes(b)).map((b) => [b, nomB(b)])]], (v) => change(() => o.g[c].push(v))));
+      });
+      gs.append(k);
+    });
+    el.append(gs);
+    if (etat.groupes.length < MAXG) { const a = rfgEl('div', 'op-outils'); a.append(bouton('btn3d sec', '+ ' + T('Ajouter un groupe', 'Add a group', 'Gruppe hinzufügen'), () => change(() => etat.groupes.push({nom: '', m: [], p1: [], p2: []})))); el.append(a); }
+
+    const dt = rfgEl('details', 'repli'); dt.open = ouvert; dt.addEventListener('toggle', () => { ouvert = dt.open; });
+    dt.append(rfgEl('summary', '', T('Qui participe ?', 'Who is taking part?', 'Wer nimmt teil?') + ' (' + etat.joueurs.length + ')'), rfgEl('p', 'note', T('Cochez les inscrits, puis « Répartir automatiquement » : les 4 plus puissants vont en renfort, les autres sont équilibrés entre les groupes. Sans sélection, ce sont les présents de la dernière guerre (Légion 1).', 'Tick the registered players, then “Assign automatically”: the 4 strongest become reinforcements, the others are balanced between the groups. With no selection, those present at the last war (Legion 1) are used.', 'Hake die Angemeldeten an, dann „Automatisch verteilen“: Die 4 Stärksten werden Verstärkung, die übrigen werden ausgeglichen verteilt. Ohne Auswahl gelten die Teilnehmer des letzten Krieges (Legion 1).')));
+    const r = rfgEl('div', 'op-r');
+    [...new Set([...p.keys(), ...etat.joueurs])].sort((a, b) => (p.get(b) || 0) - (p.get(a) || 0)).forEach((n) => {
+      const l = rfgEl('label'), c = rfgEl('input'); c.type = 'checkbox'; c.checked = etat.joueurs.includes(n);
+      c.addEventListener('change', () => change(() => { if (c.checked) etat.joueurs.push(n); else { etat.joueurs = etat.joueurs.filter((x) => x !== n); retire(n); } })); l.append(c, rfgEl('span', '', pm(n))); r.append(l);
+    });
+    dt.append(r); el.append(dt);
+  });
+  if (recu) setTimeout(() => { const n = document.getElementById('plan'); if (n) n.scrollIntoView(); }, 600);
+})();
 </script>
 
 </div>
